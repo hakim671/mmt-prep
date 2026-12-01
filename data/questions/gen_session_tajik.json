@@ -1,0 +1,584 @@
+{
+ "questions": [
+  {
+   "topic": "tajik.noun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима исми хос аст?",
+   "options": [
+    "шаҳр",
+    "дарё",
+    "Душанбе",
+    "кӯҳ"
+   ],
+   "answer": 2,
+   "explanation": "Исми хос номи як чизи ягона аст ва бо ҳарфи калон навишта мешавад: Душанбе.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.noun · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.noun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима бо пасванди -он ҷамъ баста шудааст?",
+   "options": [
+    "китобҳо",
+    "дарахтон",
+    "мизҳо",
+    "қаламҳо"
+   ],
+   "answer": 1,
+   "explanation": "Пасвандҳои ҷамъ -ҳо ва -он мебошанд; дар «дарахтон» -он омадааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.noun · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.noun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима исми ҷамъ аст?",
+   "options": [
+    "китоб",
+    "мардум",
+    "деҳа",
+    "дафтар"
+   ],
+   "answer": 1,
+   "explanation": "Исми ҷамъ дар шакли танҳо маҷмӯи шахсон ё чизҳоро мефаҳмонад: мардум, лашкар, рама.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.noun · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.noun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима исми маънӣ (абстрактӣ) аст?",
+   "options": [
+    "санг",
+    "дарахт",
+    "шодӣ",
+    "мошин"
+   ],
+   "answer": 2,
+   "explanation": "Исми маънӣ чизеро ифода мекунад, ки дида ва даст расонида намешавад: шодӣ, дониш.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.noun · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.noun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар кадом калима пасванди -е номуайяниро ифода мекунад?",
+   "options": [
+    "китобе (Китобе харидам.)",
+    "хонаҳо",
+    "дарахтон",
+    "мардум"
+   ],
+   "answer": 0,
+   "explanation": "Пасванди -е ба исм маънои «як, ягон»-ро медиҳад: китобе — як китоб.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.noun · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.noun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ибораи «китоби нав» унсури -и чӣ ном дорад?",
+   "options": [
+    "бандаки хабарӣ",
+    "бандаки изофӣ",
+    "пасванди ҷамъ",
+    "пешванд"
+   ],
+   "answer": 1,
+   "explanation": "Изофа (-и) калимаҳоро дар ибора мепайвандад: китоби нав, хонаи падар.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.noun · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима сифати феълии замони ҳозира аст?",
+   "options": [
+    "хонанда",
+    "хонда",
+    "хондагӣ",
+    "хонд"
+   ],
+   "answer": 0,
+   "explanation": "Сифати феълии замони ҳозира бо пасванди -анда сохта мешавад: хонанда, нависанда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима сифати феълии замони гузашта бо пасванди -гӣ аст?",
+   "options": [
+    "равон",
+    "раванда",
+    "рафтагӣ",
+    "равед"
+   ],
+   "answer": 2,
+   "explanation": "Пасванди -гӣ ба асоси гузашта илова мешавад: рафт + а + гӣ = рафтагӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима феъли ҳоли замони ҳозира аст?",
+   "options": [
+    "хандида",
+    "хандон",
+    "хандидан",
+    "ханда"
+   ],
+   "answer": 1,
+   "explanation": "Феъли ҳоли замони ҳозира бо пасванди -он сохта мешавад: хандон, гирён, гӯён.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ӯ хандида ба хона даромад» калимаи «хандида» кадом ҳиссаи нутқ аст?",
+   "options": [
+    "исм",
+    "сифат",
+    "масдар",
+    "феъли ҳол"
+   ],
+   "answer": 3,
+   "explanation": "«Хандида» тарзи амали «даромад»-ро мефаҳмонад (чӣ тавр даромад?) — феъли ҳол аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима масдар аст?",
+   "options": [
+    "хонд",
+    "хондан",
+    "хонда",
+    "хонанда"
+   ],
+   "answer": 1,
+   "explanation": "Масдар номи амал аст ва бо -ан/-дан/-тан тамом мешавад: хондан.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Мактуби навиштаи ту ба ман расид» сифати феълӣ кадом калима аст?",
+   "options": [
+    "мактуби",
+    "навиштаи",
+    "ту",
+    "расид"
+   ],
+   "answer": 1,
+   "explanation": "«Навишта» аломати «мактуб»-ро бо амал мефаҳмонад (кадом мактуб?) — сифати феълӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима бо пасванди -анда сохта шуда, дар забон ҳамчун исм низ кор фармуда мешавад?",
+   "options": [
+    "навишта",
+    "нависанда",
+    "навиштагӣ",
+    "навишт"
+   ],
+   "answer": 1,
+   "explanation": "Нависанда, хонанда, сароянда — сифатҳои феълӣ, ки исм ҳам шудаанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Феъли ҳол ба кадом савол ҷавоб медиҳад?",
+   "options": [
+    "кӣ? чӣ?",
+    "чӣ тавр? чӣ кор карда?",
+    "кадом? чӣ гуна?",
+    "чанд? чандум?"
+   ],
+   "answer": 1,
+   "explanation": "Феъли ҳол тарзи иҷрои амали асосиро мефаҳмонад: чӣ тавр? чӣ кор карда?",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Сифати феълӣ ба кадом савол ҷавоб медиҳад?",
+   "options": [
+    "кӣ? чӣ?",
+    "чӣ тавр? чӣ кор карда?",
+    "кадом? чӣ гуна?",
+    "чанд? чандум?"
+   ],
+   "answer": 2,
+   "explanation": "Сифати феълӣ мисли сифат аломати предметро мефаҳмонад: кадом? чӣ гуна?",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.participle",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ӯ инро гуфта, аз хона баромад» кадом калима феъли ҳол аст?",
+   "options": [
+    "Ӯ",
+    "инро",
+    "гуфта",
+    "баромад"
+   ],
+   "answer": 2,
+   "explanation": "«Гуфта» амали иловагиро мефаҳмонад, ки пеш аз «баромад» иҷро шудааст — феъли ҳол.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.participle · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар кадом ҷумла вергул лозим аст (аломатҳо гузошта нашудаанд)?",
+   "options": [
+    "Дар боғ себ нок ва олу пухтанд",
+    "Ман ба мактаб рафтам",
+    "Ӯ китоб мехонад",
+    "Ҳаво гарм аст"
+   ],
+   "answer": 0,
+   "explanation": "Аъзоёи ҳамҷинси бепайвандак бо вергул ҷудо мешаванд: себ, нок ва олу.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Дӯстон, биёед!» вергул чиро ҷудо мекунад?",
+   "options": [
+    "мубтадоро",
+    "мурожиатро",
+    "хабарро",
+    "пуркунандаро"
+   ],
+   "answer": 1,
+   "explanation": "Калимае, ки ба касе муроҷиат мекунад, мурожиат аст ва бо вергул ҷудо мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Албатта, ӯ меояд» калимаи «албатта» чӣ аст ва бо чӣ ҷудо шудааст?",
+   "options": [
+    "мубтадо, бо тире",
+    "мурожиат, бо дунуқта",
+    "калимаи туфайлӣ, бо вергул",
+    "хабар, бо вергул"
+   ],
+   "answer": 2,
+   "explanation": "Калимаҳои туфайлӣ (албатта, шояд, аз афташ) муносибати гӯяндаро нишон медиҳанд ва бо вергул ҷудо мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар охири ҷумлаи «Ту кай меоӣ» кадом аломат гузошта мешавад?",
+   "options": [
+    "нуқта",
+    "вергул",
+    "аломати хитоб",
+    "аломати савол"
+   ],
+   "answer": 3,
+   "explanation": "Ҷумлаи саволӣ бо аломати савол (?) тамом мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар охири ҷумлаи «Чӣ ҳавои хуш» кадом аломат гузошта мешавад?",
+   "options": [
+    "нуқта",
+    "аломати савол",
+    "аломати хитоб",
+    "сенуқта"
+   ],
+   "answer": 2,
+   "explanation": "Ҷумлаи бо ҳиссиёт гуфташуда (хитобӣ) бо аломати хитоб (!) тамом мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар кадом ҷумла тире гузошта мешавад?",
+   "options": [
+    "Душанбе пойтахти Тоҷикистон",
+    "Ман мехонам",
+    "Ӯ донишҷӯ аст",
+    "Ҳаво сард шуд"
+   ],
+   "answer": 0,
+   "explanation": "Агар мубтадо ва хабар ҳарду исм бошанд ва бандак набошад, байни онҳо тире меояд: Душанбе — пойтахти Тоҷикистон.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Дар боғ дарахтони мевадор бисёранд… себ, нок, зардолу» ба ҷои сенуқта кадом аломат меояд?",
+   "options": [
+    "вергул",
+    "тире",
+    "нуқта",
+    "дунуқта"
+   ],
+   "answer": 3,
+   "explanation": "Пас аз калимаи ҷамъбасткунанда, пеш аз шуморидан дунуқта гузошта мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Нутқи айнан нақлшуда бо кадом аломат ҷудо карда мешавад?",
+   "options": [
+    "қавс",
+    "нохунак",
+    "вергул",
+    "сенуқта"
+   ],
+   "answer": 1,
+   "explanation": "Суханони айнан нақлшуда дар нохунак (« ») гирифта мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи мураккаби пайвасти «Борон борид замин тар шуд» қисмҳо бо кадом аломат ҷудо мешаванд?",
+   "options": [
+    "вергул",
+    "нуқта",
+    "аломати савол",
+    "нохунак"
+   ],
+   "answer": 0,
+   "explanation": "Ҷумлаҳои содаи таркиби ҷумлаи мураккаб бо вергул ҷудо мешаванд: Борон борид, замин тар шуд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар кадом ҷумла пеш аз «ки» вергул гузоштан лозим аст?",
+   "options": [
+    "Ман медонам ки ӯ меояд",
+    "Ӯ ба хона омад",
+    "Мо китоб хондем",
+    "Падар ба кор рафт"
+   ],
+   "answer": 0,
+   "explanation": "Ҷумлаи пайрав бо пайвандаки «ки» аз ҷумлаи сардор бо вергул ҷудо мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар охири ҷумлаи хабарии оддӣ кадом аломат гузошта мешавад?",
+   "options": [
+    "аломати савол",
+    "аломати хитоб",
+    "нуқта",
+    "дунуқта"
+   ],
+   "answer": 2,
+   "explanation": "Ҷумлаи хабарӣ (нақлӣ) бо нуқта тамом мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Барои ифодаи фикри нотамом кадом аломат истифода мешавад?",
+   "options": [
+    "нуқта",
+    "вергул",
+    "дунуқта",
+    "сенуқта"
+   ],
+   "answer": 3,
+   "explanation": "Сенуқта (...) нотамомӣ ё таваққуфи фикрро нишон медиҳад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.punctuation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калимаҳои такрории «тез-тез» бо кадом аломат навишта мешаванд?",
+   "options": [
+    "вергул",
+    "нимтире (дефис)",
+    "тире",
+    "дунуқта"
+   ],
+   "answer": 1,
+   "explanation": "Калимаҳои такрорӣ бо нимтире навишта мешаванд: тез-тез, оҳиста-оҳиста.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tajik.punctuation · tg #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+// SQLite для разработки. Для продакшена: provider = "postgresql" и DATABASE_URL на Postgres.
+// Перечисления хранятся строками (значения описаны в src/lib/constants.ts).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  phone        String   @unique
+  name         String
+  passwordHash String
+  role         String   @default("STUDENT") // STUDENT | ADMIN
+  uiLang       String   @default("tg")
+  createdAt    DateTime @default(now())
+
+  student      StudentProfile?
+  attempts     Attempt[]
+  exams        Exam[]
+  topicStates  TopicState[]
+  payments     Payment[]
+  sessions     Session[]
+  theoryLogs   TheoryLog[]
+}
+
+// Вход на устройстве: одна запись на каждый вход (cookie sid содержит её id). Удаление записи = выход на этом устройстве.
+model Session {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userAgent  String   @default("")
+  createdAt  DateTime @default(now())
+  lastSeenAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model StudentProfile {
+  id               String    @id @default(cuid())
+  userId           String    @unique
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  clusterId        Int?
+  cluster          Cluster?  @relation(fields: [clusterId], references: [id])
+  examLang         String    @default("tg") // язык сдачи предметов (кроме таджикского языка): tg | ru
+  foreignLang      String    @default("en")
+  paidAt           DateTime?
+  diagnosticDoneAt DateTime?
+  nextCheckinDue   DateTime?
+  completedAt      DateTime?
+  // Целевая специальность: по её максимумам субтестов считается балл ММТ (из 500) в разделе «Экзамен»
+  targetSpecialtyId String?
+  targetSpecialty   Specialty? @relation(fields: [targetSpecialtyId], references: [id], onDelete: SetNull)
+  // Фокус практики по каждому предмету (ученик сам выбирает предмет, система — тему):
+  // JSON { [subjectId]: { primary: topicId | null, prev: topicId | null, left: число задач плавного перехода } }
+  focus            String    @default("{}")
+
+}
+
+model Cluster {
+  id       Int              @id
+  nameTg   String
+  nameRu   String
+  minutes  Int              // время реального экзамена (часть А)
+  subjects ClusterSubject[]
+  students StudentProfile[]
+}
+
+model Subject {
+  id        String           @id // math, physics, ...
+  nameTg    String
+  nameRu    String
+  // Язык контента: "tg" — только таджикский, "ru" — только русский, "any" — по выбору ученика, "foreign" — иностранный
+  langMode  String           @default("any")
+  clusters  ClusterSubject[]
+  topics    Topic[]
+}
+
+model ClusterSubject {
+  clusterId Int
+  cluster   Cluster @relation(fields: [clusterId], references: [id], onDelete: Cascade)
+  subjectId String
+  subject   Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  order     Int     // А1..А4
+  weight    Float   @default(1) // вес предмета в итоговом балле кластера
+  onlyLang  String? // напр. в кластере 3: адабиёти тоҷик (tg) или забон ва адабиёти рус (ru)
+
+  @@id([clusterId, subjectId])
+}
+
+model Topic {
+  id         String        @id @default(cuid())
+  subjectId  String
+  subject    Subject       @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  code       String        @unique // math.trig
+  nameTg     String
+  nameRu     String
+  order      Int
+  // Сколько заданий по теме в среднем в реальном субтесте (определяет «вес» темы)
+  blueprint  Float         @default(1)
+  prereqs    TopicPrereq[] @relation("TopicPrereqs")
+  requiredBy TopicPrereq[] @relation("TopicRequiredBy")
+  questions  Question[]
+  states     TopicState[]
+  attempts   Attempt[]
+}
+
+model TopicPrereq {
+  topicId  String
+  topic    Topic  @relation("TopicPrereqs", fields: [topicId], references: [id], onDelete: Cascade)
+  prereqId String
+  prereq   Topic  @relation("TopicRequiredBy", fields: [prereqId], references: [id], onDelete: Cascade)
+
+  @@id([topicId, prereqId])
+}
+
+model Question {
+  id            String     @id @default(cuid())
+  topicId       String
+  topic         Topic      @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  type          String     // SINGLE | MATCHING | OPEN
+  difficulty    Int        @default(2) // 1 лёгкая, 2 средняя, 3 сложная
+  lang          String     @default("tg")
+  stem          String     // текст условия, формулы в $...$
+  options       String     @default("[]") // JSON: SINGLE: ["..",".."x4]; MATCHING: {"left":[4],"right":[5]}
+  answer        String     // JSON: SINGLE: 0..3; MATCHING: [r,r,r,r] (индексы 0..4); OPEN: "123"
+  explanation   String     @default("")
+  // Объяснение показывается ученику только после проверки админом: NONE | DRAFT | APPROVED
+  explanationStatus String @default("NONE")
+  // Для задач по английскому объяснение пишется на двух языках: explanation — таджикский, explanationRu — русский
+  explanationRu String?
+  imageUrl      String?
+  // FULL — вся задача (условие + варианты) на картинке из сборника; ученик отвечает кнопками A–D / сеткой / числом
+  imageMode     String     @default("NONE")
+  source        String     @default("PAST") // PAST | GENERATED
+  sourceRef     String?    // напр. "ntc.tj namuna 2026 math #123"
+  status        String     @default("PENDING") // PENDING | APPROVED | REJECTED
+  reviewNote    String?
+  reviewedById  String?
+  reviewedAt    DateTime?
+  targetSeconds Int        @default(90)
+  createdAt     DateTime   @default(now())
+  attempts      Attempt[]
+  examItems     ExamItem[]
+
+  @@index([topicId, status, lang, difficulty])
+}
+
+model Attempt {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  topicId    String
+  topic      Topic    @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  mode       String   // PRACTICE | REVIEW | DIAGNOSTIC | CHECKIN
+  difficulty Int
+  answer     String
+  correct    Boolean
+  score      Float    // 0..1 (частичный балл для соответствия)
+  timeMs     Int
+  createdAt  DateTime @default(now())
+
+  @@index([userId, topicId, createdAt])
+}
+
+model Exam {
+  id         String     @id @default(cuid())
+  userId     String
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind       String     // DIAGNOSTIC | CHECKIN | FULL (полный пробный ММТ, раздел «Экзамен»)
+  startedAt  DateTime   @default(now())
+  deadlineAt DateTime
+  finishedAt DateTime?
+  score      Float?     // доля 0..1
+  report     String?    // JSON: результаты по предметам и темам
+  items      ExamItem[]
+}
+
+model ExamItem {
+  id         String   @id @default(cuid())
+  examId     String
+  exam       Exam     @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  order      Int
+  answer     String?
+  timeMs     Int?
+
+  @@unique([examId, order])
+}
+
+model TopicState {
+  userId        String
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topicId       String
+  topic         Topic     @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  status        String    @default("NEW") // NEW | ACTIVE | MASTERED
+  estimate      Float     @default(0.5)   // оценка владения 0..1
+  evidence      Int       @default(0)     // сколько ответов из экзаменов
+  difficulty    Int       @default(1)
+  masteredAt    DateTime?
+  lastSeenAt    DateTime?
+  needsReview   Boolean   @default(false) // провал на чек-ине по освоенной теме
+
+  @@id([userId, topicId])
+}
+
+model Payment {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  amountCents Int
+  currency    String    @default("USD")
+  status      String    @default("PENDING") // PENDING | PAID | REJECTED
+  provider    String    @default("manual")
+  reference   String?
+  createdAt   DateTime  @default(now())
+  confirmedAt DateTime?
+}
+
+// Специальности и максимум баллов каждого субтеста части А (А1–А4, сумма 500).
+// Максимумы зависят от основной дисциплины специальности (п. 202 Порядка ЦВЭ).
+// Перечень загружается из data/ntc_subtests_2023.json (stat.ntc.tj) при seed (scripts/specialties_sync.ts).
+model Specialty {
+  id         String   @id @default(cuid())
+  clusterId  Int
+  nameTg     String
+  nameRu     String
+  a1         Int
+  a2         Int
+  a3         Int
+  a4         Int
+  source     String   @default("manual") // ntc2023 | manual
+  university String   @default("")
+  createdAt  DateTime @default(now())
+  students   StudentProfile[]
+
+  @@unique([clusterId, nameTg, a1, a2, a3, a4])
+  @@index([clusterId])
+}
+
+// Пройденные уроки теории (журнал: одна запись на каждое прохождение, повтор урока тоже записывается).
+// lesson: 1..n — номер урока в файле теории, 0 — итоговое испытание темы.
+// По журналу считаются пройденные уроки, XP (лучший результат за каждый урок) и серия дней подряд.
+model TheoryLog {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topicCode String
+  lesson    Int
+  xp        Int
+  mistakes  Int      @default(0)
+  createdAt DateTime @default(now())
+
+  @@index([userId, topicCode])
+  @@index([userId, createdAt])
+}

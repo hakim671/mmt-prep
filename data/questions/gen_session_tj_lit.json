@@ -1,0 +1,204 @@
+{
+ "questions": [
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Шеъри халқии чормисраӣ, ки бештар дар мавзӯи ишқу ҳиҷрон эҷод шудааст, чӣ ном дорад?",
+   "options": [
+    "қасида",
+    "дубайтӣ",
+    "маснавӣ",
+    "ғазал"
+   ],
+   "answer": 1,
+   "explanation": "Дубайтӣ — шеъри халқии чормисраӣ (ду байт); қасида ва ғазал — жанрҳои адабиёти хаттӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Жанри адабиёти шифоҳӣ, ки дар он чизеро пинҳонӣ тасвир карда, ёфтани онро талаб мекунанд:",
+   "options": [
+    "чистон",
+    "афсона",
+    "ривоят",
+    "латифа"
+   ],
+   "answer": 0,
+   "explanation": "Чистон — тасвири пӯшидаи предмет, ки шунаванда бояд онро ёбад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Сухани кӯтоҳи пурмаънои халқӣ, ки хулосаи таҷрибаи ҳаётро ифода мекунад:",
+   "options": [
+    "достон",
+    "алла",
+    "зарбулмасал",
+    "фалак"
+   ],
+   "answer": 2,
+   "explanation": "Зарбулмасал ва мақол — суханони кӯтоҳи ҳикматнок: «Сабр кунӣ, аз ғӯра ҳалво месозӣ».",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Достони қаҳрамонии халқи тоҷик кадом аст?",
+   "options": [
+    "«Шоҳнома»",
+    "«Гулистон»",
+    "«Маснавии маънавӣ»",
+    "«Гӯрӯғлӣ»"
+   ],
+   "answer": 3,
+   "explanation": "«Гӯрӯғлӣ» — эпоси халқӣ, ки онро гӯрӯғлихонҳо шифоҳӣ месароянд; дигарон асарҳои муаллифони маълуманд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Суруде, ки модар барои хобондани кӯдак мехонад, чӣ ном дорад?",
+   "options": [
+    "алла",
+    "ёр-ёр",
+    "мӯя",
+    "фалак"
+   ],
+   "answer": 0,
+   "explanation": "Алла — суруди меҳрубононаи модар барои кӯдак.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Суруди анъанавии тӯйи арӯсӣ кадом аст?",
+   "options": [
+    "мӯя",
+    "ёр-ёр",
+    "алла",
+    "чистон"
+   ],
+   "answer": 1,
+   "explanation": "«Ёр-ёр»-ро дар маросими гусели арӯс месароянд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳикояи халқии хаёлӣ, ки аксар вақт бо «Буд, набуд…» сар мешавад:",
+   "options": [
+    "дубайтӣ",
+    "зарбулмасал",
+    "афсона",
+    "мӯя"
+   ],
+   "answer": 2,
+   "explanation": "Афсона воқеаҳои хаёлӣ, ҳайвоноти гӯянда ва ҷодуро тасвир мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Суруди мотамӣ, ки дар маросими азо хонда мешавад:",
+   "options": [
+    "ёр-ёр",
+    "алла",
+    "лапар",
+    "мӯя"
+   ],
+   "answer": 3,
+   "explanation": "Мӯя (навҳа) — суруди ғамангез дар мотам.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Хусусияти асосии адабиёти шифоҳии халқ кадом аст?",
+   "options": [
+    "шифоҳӣ интиқол ёфтан ва дастаҷамъона эҷод шудан",
+    "муаллифи маълум доштан",
+    "танҳо дар китобҳо мавҷуд будан",
+    "танҳо бо забони арабӣ эҷод шудан"
+   ],
+   "answer": 0,
+   "explanation": "Фолклор даҳон ба даҳон мегузарад ва муаллифи ягона надорад — онро халқ эҷод кардааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tjlit.folk",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Суруди халқӣ дар бораи ғаму шикоят аз тақдир, ки бештар дар Кӯлобу Бадахшон маъмул аст:",
+   "options": [
+    "алла",
+    "фалак",
+    "ёр-ёр",
+    "чистон"
+   ],
+   "answer": 1,
+   "explanation": "«Фалак» — суруди кӯҳистонӣ, ки дар он сароянда аз фалак (тақдир) шикоят мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · tjlit.folk · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

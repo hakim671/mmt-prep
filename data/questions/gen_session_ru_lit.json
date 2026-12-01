@@ -1,0 +1,704 @@
+{
+ "questions": [
+  {
+   "topic": "rulit.spelling",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове на месте пропуска пишется Ъ?",
+   "options": [
+    "под…езд",
+    "в…юга",
+    "сем…я",
+    "солов…и"
+   ],
+   "answer": 0,
+   "explanation": "Ъ пишется после приставки на согласную перед е, ё, ю, я: подъезд. В остальных — разделительный Ь в корне/окончании.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.spelling · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.spelling",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове пишется НН?",
+   "options": [
+    "серебря…ый",
+    "кожа…ый",
+    "деревя…ый",
+    "глиня…ый"
+   ],
+   "answer": 2,
+   "explanation": "Суффиксы -ан-, -ян- пишутся с одной Н, но слова-исключения стеклянный, оловянный, деревянный — с НН.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.spelling · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.spelling",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове НЕ пишется слитно?",
+   "options": [
+    "(не)навидеть",
+    "(не)знать",
+    "(не)читал",
+    "(не)был"
+   ],
+   "answer": 0,
+   "explanation": "С глаголами НЕ пишется раздельно, кроме слов, которые без НЕ не употребляются: ненавидеть.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.spelling · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.spelling",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове на месте пропуска пишется И?",
+   "options": [
+    "пр…бежать",
+    "пр…красный",
+    "пр…одолеть",
+    "пр…рвать"
+   ],
+   "answer": 0,
+   "explanation": "ПРИ- означает приближение (прибежать); ПРЕ- — «очень» или «пере-» (прекрасный, прервать), преодолеть — словарное.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.spelling · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.spelling",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове пропущена безударная гласная О?",
+   "options": [
+    "к…рова",
+    "м…дведь",
+    "к…пуста",
+    "т…традь"
+   ],
+   "answer": 0,
+   "explanation": "корова — словарное слово; медведь, тетрадь — с Е, капуста — с А.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.spelling · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.spelling",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове на месте пропуска пишется А?",
+   "options": [
+    "предл…жить",
+    "изл…гать",
+    "пол…жить",
+    "отл…жить"
+   ],
+   "answer": 1,
+   "explanation": "Корень -лаг-/-лож-: перед Г пишется А (излагать), перед Ж — О (предложить).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.spelling · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком предложении пропущена запятая?",
+   "options": [
+    "Я знаю что ты прав.",
+    "Мама купила хлеб и молоко.",
+    "Солнце светит ярко.",
+    "Он пришёл домой поздно вечером."
+   ],
+   "answer": 0,
+   "explanation": "В сложноподчинённом предложении придаточное отделяется запятой: Я знаю, что ты прав.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком предложении нужно поставить тире?",
+   "options": [
+    "Москва столица России.",
+    "Он мой друг.",
+    "Сегодня тепло.",
+    "Я читаю книгу."
+   ],
+   "answer": 0,
+   "explanation": "Тире ставится между подлежащим и сказуемым, выраженными существительными: Москва — столица России. Если подлежащее — местоимение, тире не нужно.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Что выделено запятой в предложении «Мама, я пришёл!»?",
+   "options": [
+    "подлежащее",
+    "обращение",
+    "вводное слово",
+    "однородные члены"
+   ],
+   "answer": 1,
+   "explanation": "Слово, называющее того, к кому обращаются, — обращение; оно выделяется запятыми.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Что выделено запятой в предложении «Конечно, он придёт»?",
+   "options": [
+    "обращение",
+    "причастный оборот",
+    "вводное слово",
+    "сказуемое"
+   ],
+   "answer": 2,
+   "explanation": "«Конечно» выражает отношение говорящего — это вводное слово, оно выделяется запятыми.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком предложении пропущена запятая?",
+   "options": [
+    "Я купил и хлеб и молоко.",
+    "Он читал и писал.",
+    "Мы гуляли в парке.",
+    "Птицы пели весело."
+   ],
+   "answer": 0,
+   "explanation": "При повторяющемся союзе «и…и» между однородными членами ставится запятая: и хлеб, и молоко.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какой знак ставится после обобщающего слова перед перечислением: «В саду росли цветы… розы, лилии, астры»?",
+   "options": [
+    "тире",
+    "запятая",
+    "точка с запятой",
+    "двоеточие"
+   ],
+   "answer": 3,
+   "explanation": "Обобщающее слово стоит перед однородными членами — ставится двоеточие.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком предложении нужно выделить запятыми причастный оборот?",
+   "options": [
+    "Построенный в прошлом году дом высокий.",
+    "Дом построенный в прошлом году высокий.",
+    "Высокий дом стоит у реки.",
+    "Дом построили в прошлом году."
+   ],
+   "answer": 1,
+   "explanation": "Причастный оборот после определяемого слова выделяется: Дом, построенный в прошлом году, высокий.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком предложении пропущена запятая?",
+   "options": [
+    "Прочитав книгу он лёг спать.",
+    "Он прочитал книгу и лёг спать.",
+    "Он читал книгу вечером.",
+    "Вечером он лёг спать."
+   ],
+   "answer": 0,
+   "explanation": "Деепричастный оборот всегда выделяется запятыми: Прочитав книгу, он лёг спать.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.punctuation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите правильно оформленную прямую речь.",
+   "options": [
+    "«Я приду» — сказал он.",
+    "«Я приду», сказал он.",
+    "«Я приду», — сказал он.",
+    "«Я приду» сказал он."
+   ],
+   "answer": 2,
+   "explanation": "Если прямая речь стоит перед словами автора: «П», — а.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.punctuation · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "К какому стилю относятся заявление и доверенность?",
+   "options": [
+    "научному",
+    "официально-деловому",
+    "художественному",
+    "разговорному"
+   ],
+   "answer": 1,
+   "explanation": "Документы пишут официально-деловым стилем: стандартные формулы, точность, нет эмоций.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Текст учебника физики написан в стиле",
+   "options": [
+    "научном",
+    "публицистическом",
+    "художественном",
+    "разговорном"
+   ],
+   "answer": 0,
+   "explanation": "Научный стиль: термины, определения, логичность и точность.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Газетная статья об общественных проблемах относится к стилю",
+   "options": [
+    "научному",
+    "официально-деловому",
+    "публицистическому",
+    "разговорному"
+   ],
+   "answer": 2,
+   "explanation": "Публицистический стиль информирует и воздействует на читателя — газеты, журналы, выступления.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Роман и рассказ написаны в стиле",
+   "options": [
+    "научном",
+    "официально-деловом",
+    "публицистическом",
+    "художественном"
+   ],
+   "answer": 3,
+   "explanation": "Художественный стиль создаёт образы и использует средства выразительности.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Непринуждённая беседа друзей — пример стиля",
+   "options": [
+    "научного",
+    "разговорного",
+    "официально-делового",
+    "публицистического"
+   ],
+   "answer": 1,
+   "explanation": "Разговорный стиль — повседневное неофициальное общение.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком слове ударение поставлено правильно?",
+   "options": [
+    "звонИт",
+    "катАлог",
+    "дОговор",
+    "килОметр"
+   ],
+   "answer": 0,
+   "explanation": "Нормы: звонИт, каталОг, договОр, киломЕтр.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите словосочетание с речевой избыточностью (плеоназмом).",
+   "options": [
+    "свободная вакансия",
+    "новая книга",
+    "высокий дом",
+    "тёплый день"
+   ],
+   "answer": 0,
+   "explanation": "Вакансия — это и есть свободное место, слово «свободная» лишнее.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите правильный вариант.",
+   "options": [
+    "одеть шапку",
+    "надеть шапку",
+    "одеть куртку на себя",
+    "надеть ребёнка"
+   ],
+   "answer": 1,
+   "explanation": "Надеть что-то (на себя), одеть кого-то: надеть шапку, одеть ребёнка.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая форма соответствует литературной норме?",
+   "options": [
+    "ихний дом",
+    "их дом",
+    "евоный дом",
+    "ихин дом"
+   ],
+   "answer": 1,
+   "explanation": "Притяжательное местоимение — «их»; «ихний», «евоный» — просторечие.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Нормативная форма множественного числа слова «договор» —",
+   "options": [
+    "договоры",
+    "договора",
+    "договорья",
+    "договоря"
+   ],
+   "answer": 0,
+   "explanation": "По норме: договор — договоры (форма «договора» — разговорная).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какой вариант правильный?",
+   "options": [
+    "пара носок",
+    "пара носков",
+    "пара носоков",
+    "пара носка"
+   ],
+   "answer": 1,
+   "explanation": "Род. п. мн. ч.: носков (но: чулок, сапог).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Существительное «кофе» по норме относится к роду",
+   "options": [
+    "среднему",
+    "женскому",
+    "мужскому",
+    "общему"
+   ],
+   "answer": 2,
+   "explanation": "Кофе — мужского рода: чёрный кофе, горячий кофе.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая форма числительного правильная?",
+   "options": [
+    "около пятиста рублей",
+    "около пятисот рублей",
+    "около пятьсот рублей",
+    "около пятисотен рублей"
+   ],
+   "answer": 1,
+   "explanation": "Р. п. от «пятьсот» — пятисот: склоняются обе части.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Термины, точность и логичность прежде всего характерны для стиля",
+   "options": [
+    "разговорного",
+    "художественного",
+    "научного",
+    "публицистического"
+   ],
+   "answer": 2,
+   "explanation": "Научный стиль сообщает точные знания, поэтому в нём много терминов и строгая логика.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите вариант, соответствующий норме.",
+   "options": [
+    "ложить книгу",
+    "класть книгу",
+    "покласть книгу",
+    "ложу книгу"
+   ],
+   "answer": 1,
+   "explanation": "Литературная форма — класть (кладу); «ложить», «покласть» — просторечие. С приставкой: положить.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите правильный вариант.",
+   "options": [
+    "согласно приказа",
+    "согласно приказу",
+    "согласно с приказом",
+    "согласно приказом"
+   ],
+   "answer": 1,
+   "explanation": "Предлог «согласно» требует дательного падежа: согласно чему? — приказу.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите правильный вариант.",
+   "options": [
+    "оплатить за проезд",
+    "оплатить проезд",
+    "заплатить проезд",
+    "оплачивать за проезд"
+   ],
+   "answer": 1,
+   "explanation": "Оплатить что? — проезд; заплатить за что? — за проезд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите правильную форму сравнения.",
+   "options": [
+    "более красивее",
+    "красивее",
+    "более красивейший",
+    "самый красивее"
+   ],
+   "answer": 1,
+   "explanation": "Нельзя смешивать простую и составную форму: красивее или более красивый.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком сочетании есть тавтология?",
+   "options": [
+    "рассказать рассказ",
+    "прочитать книгу",
+    "написать письмо",
+    "спеть песню"
+   ],
+   "answer": 0,
+   "explanation": "Тавтология — повтор однокоренных слов: рассказать рассказ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "rulit.style",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая черта характерна для разговорного стиля?",
+   "options": [
+    "термины и точность",
+    "непринуждённость, неполные предложения",
+    "канцелярские клише",
+    "строгая доказательность"
+   ],
+   "answer": 1,
+   "explanation": "Разговорная речь непринуждённа, эмоциональна, часто использует неполные предложения.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · rulit.style · ru #20",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

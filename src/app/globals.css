@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f7fb;
+  --fg: #141824;
+  --muted: #5b6275;
+  --card: #ffffff;
+  --line: #e3e6ee;
+  --primary: #2a5bd7;
+  --primary-ink: #ffffff;
+  --ok: #1f8a4c;
+  --bad: #c4372c;
+  --warn: #b7791f;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --color-warn: var(--warn);
+  /* Системные шрифты покрывают таджикскую кириллицу (ҳ ҷ қ ғ ӯ ӣ) */
+  --font-sans: "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+@utility card { @apply rounded-2xl border border-line bg-card p-5 shadow-sm; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-card px-4 py-2.5 text-sm font-medium transition hover:bg-bg disabled:cursor-not-allowed disabled:opacity-50; }
+@utility btn-primary { @apply btn border-primary bg-primary text-white hover:bg-primary/90; }
+@utility btn-danger { @apply btn border-bad text-bad hover:bg-bad/5; }
+@utility input { @apply w-full rounded-xl border border-line bg-white px-3 py-2.5 text-base outline-none focus:border-primary focus:ring-2 focus:ring-primary/20; }
+@utility label { @apply mb-1 block text-sm font-medium text-muted; }
+@utility badge { @apply inline-flex items-center rounded-full border border-line bg-bg px-2.5 py-0.5 text-xs font-medium; }
+@utility h1 { @apply text-2xl font-bold tracking-tight sm:text-3xl; }
+@utility h2 { @apply text-lg font-semibold; }
+@utility tbl { @apply w-full text-sm; }
+
+@layer components {
+  .tbl th { @apply border-b border-line px-2 py-2 text-left font-medium text-muted; }
+  .tbl td { @apply border-b border-line px-2 py-2 align-top; }
+}
+
+.katex { font-size: 1.05em; }
+
+/* Уроки теории: плавное появление карточек и шагов */
+@keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }

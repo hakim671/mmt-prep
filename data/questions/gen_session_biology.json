@@ -1,0 +1,2924 @@
+{
+ "questions": [
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Узви асосии ихроҷи одам кадом аст?",
+   "options": [
+    "ҷигар",
+    "гурдаҳо",
+    "шуш",
+    "меъда"
+   ],
+   "answer": 1,
+   "explanation": "Гурдаҳо хунро тоза карда, пешоб ҳосил мекунанд — ин роҳи асосии ихроҷ аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Главный орган выделения человека —",
+   "options": [
+    "печень",
+    "почки",
+    "лёгкие",
+    "желудок"
+   ],
+   "answer": 1,
+   "explanation": "Почки очищают кровь и образуют мочу — это главный путь выделения.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Воҳиди сохторӣ ва функсионалии гурда чӣ ном дорад?",
+   "options": [
+    "нейрон",
+    "нефрон",
+    "алвеола",
+    "ворсинка"
+   ],
+   "answer": 1,
+   "explanation": "Гурда аз миллионҳо нефрон иборат аст; ҳар нефрон пешоб ҳосил мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Структурно-функциональная единица почки —",
+   "options": [
+    "нейрон",
+    "нефрон",
+    "альвеола",
+    "ворсинка"
+   ],
+   "answer": 1,
+   "explanation": "Почка состоит из миллионов нефронов; каждый нефрон образует мочу.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пешоб аз гурдаҳо ба пешобдон тавассути чӣ ҷорӣ мешавад?",
+   "options": [
+    "роҳи пешоб (уретра)",
+    "пешобгузарҳо",
+    "артерияи гурда",
+    "венаи гурда"
+   ],
+   "answer": 1,
+   "explanation": "Пешобгузарҳо — ду найчае, ки гурдаҳоро бо пешобдон мепайванданд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Моча из почек в мочевой пузырь поступает по",
+   "options": [
+    "мочеиспускательному каналу",
+    "мочеточникам",
+    "почечной артерии",
+    "почечной вене"
+   ],
+   "answer": 1,
+   "explanation": "Мочеточники — две трубки, соединяющие почки с мочевым пузырём.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пешоби аввала дар кадом қисми нефрон ҳосил мешавад?",
+   "options": [
+    "капсулаи нефрон",
+    "пешобдон",
+    "косачаи гурда",
+    "пешобгузар"
+   ],
+   "answer": 0,
+   "explanation": "Дар капсула аз гломерули капиллярҳо об ва моддаҳои хурд филтр шуда, пешоби аввала ҳосил мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Первичная моча образуется в",
+   "options": [
+    "капсуле нефрона",
+    "мочевом пузыре",
+    "почечной лоханке",
+    "мочеточнике"
+   ],
+   "answer": 0,
+   "explanation": "В капсулу из клубочка капилляров фильтруются вода и мелкие вещества — это первичная моча.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Одами калонсол дар як шабонарӯз тақрибан чӣ қадар пешоби дуюмин хориҷ мекунад?",
+   "options": [
+    "0,2 л",
+    "1,5 л",
+    "15 л",
+    "150 л"
+   ],
+   "answer": 1,
+   "explanation": "Пешоби аввала ~150 л аст, аммо қариб ҳамаи об бармегардад; дар охир ~1,5 л пешоб мемонад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Сколько вторичной мочи выделяет взрослый человек за сутки?",
+   "options": [
+    "0,2 л",
+    "1,5 л",
+    "15 л",
+    "150 л"
+   ],
+   "answer": 1,
+   "explanation": "Первичной мочи ~150 л, но почти вся вода всасывается обратно; остаётся ~1,5 л.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар пешоби дуюмини одами солим кадом модда бояд набошад?",
+   "options": [
+    "об",
+    "мочевина",
+    "глюкоза",
+    "намакҳо"
+   ],
+   "answer": 2,
+   "explanation": "Глюкоза дар найчаҳои нефрон пурра ба хун бармегардад; глюкоза дар пешоб — аломати бемории қанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какого вещества в норме нет во вторичной моче?",
+   "options": [
+    "воды",
+    "мочевины",
+    "глюкозы",
+    "солей"
+   ],
+   "answer": 2,
+   "explanation": "Глюкоза полностью всасывается обратно в канальцах; глюкоза в моче — признак диабета.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Аз нав ҷаббидани об ва моддаҳои фоиданок ба хун дар куҷо мегузарад?",
+   "options": [
+    "капсулаи нефрон",
+    "найчаҳои нефрон",
+    "пешобдон",
+    "пешобгузар"
+   ],
+   "answer": 1,
+   "explanation": "Аз пешоби аввала дар найчаҳо об, глюкоза ва намакҳо ба хун бармегарданд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Обратное всасывание воды и полезных веществ в кровь происходит в",
+   "options": [
+    "капсуле нефрона",
+    "канальцах нефрона",
+    "мочевом пузыре",
+    "мочеточнике"
+   ],
+   "answer": 1,
+   "explanation": "В канальцах из первичной мочи в кровь возвращаются вода, глюкоза и соли.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Моддаи асосии нитрогендори пешоб кадом аст?",
+   "options": [
+    "глюкоза",
+    "мочевина",
+    "крахмал",
+    "гемоглобин"
+   ],
+   "answer": 1,
+   "explanation": "Мочевина — маҳсули зарарноки тақсимшавии сафедаҳо, ки бо пешоб хориҷ мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основное азотсодержащее вещество мочи —",
+   "options": [
+    "глюкоза",
+    "мочевина",
+    "крахмал",
+    "гемоглобин"
+   ],
+   "answer": 1,
+   "explanation": "Мочевина — вредный продукт распада белков, выводится с мочой.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Мочевина дар кадом узв ҳосил мешавад?",
+   "options": [
+    "гурдаҳо",
+    "ҷигар",
+    "шуш",
+    "пӯст"
+   ],
+   "answer": 1,
+   "explanation": "Ҷигар аммиаки заҳрнокро ба мочевинаи камзарар табдил медиҳад, гурдаҳо онро хориҷ мекунанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В каком органе образуется мочевина?",
+   "options": [
+    "в почках",
+    "в печени",
+    "в лёгких",
+    "в коже"
+   ],
+   "answer": 1,
+   "explanation": "Печень превращает ядовитый аммиак в менее вредную мочевину, а почки её выводят.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ғадудҳои арақ дар кадом қабати пӯст ҷойгиранд?",
+   "options": [
+    "эпидермис",
+    "дерма (пӯсти аслӣ)",
+    "қабати чарбуи зерипӯстӣ",
+    "мушакҳо"
+   ],
+   "answer": 1,
+   "explanation": "Ғадудҳои арақ, решаи мӯй ва рагҳо дар дерма — қабати миёнаи пӯст ҷойгиранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Потовые железы расположены в",
+   "options": [
+    "эпидермисе",
+    "дерме (собственно коже)",
+    "подкожной жировой клетчатке",
+    "мышцах"
+   ],
+   "answer": 1,
+   "explanation": "Потовые железы, корни волос и сосуды находятся в дерме — среднем слое кожи.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Арақ кардан пеш аз ҳама барои чӣ лозим аст?",
+   "options": [
+    "танзими ҳарорати бадан",
+    "ҳазми ғизо",
+    "ҳосил кардани витамин",
+    "интиқоли оксиген"
+   ],
+   "answer": 0,
+   "explanation": "Арақ аз рӯи пӯст бухор шуда, баданро хунук мекунад; ҳамзамон намак ва об хориҷ мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Главное значение потоотделения —",
+   "options": [
+    "терморегуляция",
+    "переваривание пищи",
+    "образование витаминов",
+    "перенос кислорода"
+   ],
+   "answer": 0,
+   "explanation": "Пот испаряется с кожи и охлаждает тело; заодно выводятся вода и соли.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ранги пӯстро кадом пигмент муайян мекунад?",
+   "options": [
+    "гемоглобин",
+    "хлорофилл",
+    "меланин",
+    "инсулин"
+   ],
+   "answer": 2,
+   "explanation": "Меланин дар эпидермис ҳосил шуда, пӯстро аз нурҳои ултрабунафш муҳофизат мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Цвет кожи определяет пигмент",
+   "options": [
+    "гемоглобин",
+    "хлорофилл",
+    "меланин",
+    "инсулин"
+   ],
+   "answer": 2,
+   "explanation": "Меланин образуется в эпидермисе и защищает кожу от ультрафиолета.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар пӯст зери таъсири нурҳои офтоб кадом витамин ҳосил мешавад?",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "K"
+   ],
+   "answer": 2,
+   "explanation": "Витамини D дар пӯст зери нурҳои ултрабунафш ҳосил мешавад; он барои устухонҳо лозим аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какой витамин образуется в коже под действием солнечных лучей?",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "K"
+   ],
+   "answer": 2,
+   "explanation": "Витамин D образуется в коже под ультрафиолетом; он нужен для костей.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Илтиҳоби гурда чӣ ном дорад?",
+   "options": [
+    "гастрит",
+    "нефрит",
+    "бронхит",
+    "гепатит"
+   ],
+   "answer": 1,
+   "explanation": "Решаи «нефр-» гурдаро ифода мекунад: нефрит — илтиҳоби гурда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Воспаление почек называется",
+   "options": [
+    "гастрит",
+    "нефрит",
+    "бронхит",
+    "гепатит"
+   ],
+   "answer": 1,
+   "explanation": "Корень «нефр-» означает почку: нефрит — воспаление почек.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тавассути шуш аз бадан чӣ хориҷ мешавад?",
+   "options": [
+    "мочевина",
+    "глюкоза",
+    "намакҳо",
+    "гази карбонат ва буғи об"
+   ],
+   "answer": 3,
+   "explanation": "Шуш низ узви ихроҷ аст: бо нафасбарорӣ гази карбонат ва буғи об мебарояд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Через лёгкие из организма выводятся",
+   "options": [
+    "мочевина",
+    "глюкоза",
+    "соли",
+    "углекислый газ и пары воды"
+   ],
+   "answer": 3,
+   "explanation": "Лёгкие тоже орган выделения: с выдохом уходят углекислый газ и пары воды.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Хун ба гурда тавассути кадом раг медарояд?",
+   "options": [
+    "венаи гурда",
+    "артерияи гурда",
+    "пешобгузар",
+    "венаи дарвоза"
+   ],
+   "answer": 1,
+   "explanation": "Хуни тозанашуда аз аорта бо артерияи гурда меояд, тозашуда бо венаи гурда мебарояд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Кровь поступает в почку по",
+   "options": [
+    "почечной вене",
+    "почечной артерии",
+    "мочеточнику",
+    "воротной вене"
+   ],
+   "answer": 1,
+   "explanation": "Неочищенная кровь приходит из аорты по почечной артерии, очищенная уходит по почечной вене.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом гормон миқдори пешобро кам мекунад?",
+   "options": [
+    "инсулин",
+    "адреналин",
+    "гормони зиддидиурезӣ (вазопрессин)",
+    "тироксин"
+   ],
+   "answer": 2,
+   "explanation": "Вазопрессин баргардонидани обро дар гурда зиёд мекунад, бинобар ин пешоб кам мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какой гормон уменьшает количество мочи?",
+   "options": [
+    "инсулин",
+    "адреналин",
+    "антидиуретический гормон (вазопрессин)",
+    "тироксин"
+   ],
+   "answer": 2,
+   "explanation": "Вазопрессин усиливает обратное всасывание воды в почках, поэтому мочи становится меньше.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гломерули гурда чист?",
+   "options": [
+    "тӯдаи капиллярҳо дар капсулаи нефрон",
+    "қисми пешобдон",
+    "найчаи пешобгузар",
+    "ғадуди болои гурда"
+   ],
+   "answer": 0,
+   "explanation": "Гломерул — тӯдаи капиллярҳо; аз онҳо плазмаи хун ба капсула филтр мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Почечный клубочек — это",
+   "options": [
+    "сплетение капилляров в капсуле нефрона",
+    "часть мочевого пузыря",
+    "трубка мочеточника",
+    "надпочечник"
+   ],
+   "answer": 0,
+   "explanation": "Клубочек — сплетение капилляров; из них плазма крови фильтруется в капсулу.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пайдоиши санги гурда бештар бо чӣ алоқаманд аст?",
+   "options": [
+    "нӯшидани оби бисёр",
+    "кам нӯшидани об ва зиёд истеъмол кардани намак",
+    "машқҳои ҷисмонӣ",
+    "хоби кофӣ"
+   ],
+   "answer": 1,
+   "explanation": "Агар об кам бошад, намакҳо дар пешоб ғализ шуда, ба кристаллҳо — сангҳо табдил меёбанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Образованию камней в почках больше всего способствует",
+   "options": [
+    "обильное питьё воды",
+    "недостаток воды и избыток соли в пище",
+    "физические упражнения",
+    "достаточный сон"
+   ],
+   "answer": 1,
+   "explanation": "Если воды мало, соли в моче концентрируются и выпадают кристаллами — камнями.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Қабати берунии пӯст чӣ ном дорад?",
+   "options": [
+    "дерма",
+    "қабати зерипӯстӣ",
+    "мушак",
+    "эпидермис"
+   ],
+   "answer": 3,
+   "explanation": "Эпидермис — қабати берунӣ; ҳуҷайраҳои болоии он мемуранд ва пайваста иваз мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · tg #20",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_excretion",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Наружный слой кожи называется",
+   "options": [
+    "дерма",
+    "подкожная клетчатка",
+    "мышца",
+    "эпидермис"
+   ],
+   "answer": 3,
+   "explanation": "Эпидермис — наружный слой; его верхние клетки отмирают и постоянно обновляются.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_excretion · ru #20",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Инсулинро кадом ғадуд ҳосил мекунад?",
+   "options": [
+    "ғадуди сипаршакл",
+    "ғадуди зери меъда",
+    "ғадуди болои гурда",
+    "гипофиз"
+   ],
+   "answer": 1,
+   "explanation": "Ҳуҷайраҳои махсуси ғадуди зери меъда инсулин ҳосил мекунанд, ки қанди хунро паст мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Инсулин вырабатывает",
+   "options": [
+    "щитовидная железа",
+    "поджелудочная железа",
+    "надпочечник",
+    "гипофиз"
+   ],
+   "answer": 1,
+   "explanation": "Особые клетки поджелудочной железы вырабатывают инсулин, снижающий сахар в крови.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Норасоии инсулин ба кадом беморӣ меорад?",
+   "options": [
+    "ҷоғар",
+    "гигантизм",
+    "диабети қанд",
+    "камхунӣ"
+   ],
+   "answer": 2,
+   "explanation": "Бе инсулин глюкоза ба ҳуҷайраҳо намегузарад ва дар хун зиёд мешавад — ин диабети қанд аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Недостаток инсулина приводит к",
+   "options": [
+    "зобу",
+    "гигантизму",
+    "сахарному диабету",
+    "анемии"
+   ],
+   "answer": 2,
+   "explanation": "Без инсулина глюкоза не входит в клетки и накапливается в крови — это сахарный диабет.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ғадуди сипаршакл барои ҳосил кардани гормонҳояш кадом элементро талаб мекунад?",
+   "options": [
+    "йод",
+    "оҳан",
+    "калсий",
+    "натрий"
+   ],
+   "answer": 0,
+   "explanation": "Тироксин йод дорад; бе йод ғадуд калон мешавад (ҷоғар).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Для образования своих гормонов щитовидной железе нужен",
+   "options": [
+    "йод",
+    "железо",
+    "кальций",
+    "натрий"
+   ],
+   "answer": 0,
+   "explanation": "Тироксин содержит йод; при его нехватке железа разрастается (зоб).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом гормонро ғадуди сипаршакл ҳосил мекунад?",
+   "options": [
+    "инсулин",
+    "адреналин",
+    "тироксин",
+    "гормони рушд"
+   ],
+   "answer": 2,
+   "explanation": "Тироксин суръати мубодилаи моддаҳоро танзим мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Гормон щитовидной железы —",
+   "options": [
+    "инсулин",
+    "адреналин",
+    "тироксин",
+    "гормон роста"
+   ],
+   "answer": 2,
+   "explanation": "Тироксин регулирует скорость обмена веществ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Адреналинро кадом ғадуд ҳосил мекунад?",
+   "options": [
+    "гипофиз",
+    "ғадудҳои болои гурда",
+    "ғадуди сипаршакл",
+    "ғадуди зери меъда"
+   ],
+   "answer": 1,
+   "explanation": "Адреналин аз ғадудҳои болои гурда ҳангоми тарс ва ҳаяҷон хориҷ мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Адреналин вырабатывают",
+   "options": [
+    "гипофиз",
+    "надпочечники",
+    "щитовидная железа",
+    "поджелудочная железа"
+   ],
+   "answer": 1,
+   "explanation": "Адреналин выделяют надпочечники при страхе и волнении.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Адреналин ба бадан чӣ гуна таъсир мерасонад?",
+   "options": [
+    "дилро суст мекунад",
+    "қанди хунро паст мекунад",
+    "рагҳои мушакҳоро танг мекунад",
+    "задани дилро тез ва қанди хунро зиёд мекунад"
+   ],
+   "answer": 3,
+   "explanation": "Адреналин баданро барои «ҷангидан ё гурехтан» омода мекунад: дил тез мезанад, қанд зиёд мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Как действует адреналин?",
+   "options": [
+    "замедляет работу сердца",
+    "снижает сахар в крови",
+    "сужает сосуды мышц",
+    "учащает сердцебиение и повышает сахар в крови"
+   ],
+   "answer": 3,
+   "explanation": "Адреналин готовит организм «бороться или бежать»: сердце бьётся чаще, сахар растёт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом ғадудро «ғадуди асосӣ»-и системаи эндокринӣ меноманд?",
+   "options": [
+    "гипофиз",
+    "ғадуди сипаршакл",
+    "ғадуди болои гурда",
+    "тимус"
+   ],
+   "answer": 0,
+   "explanation": "Гипофиз бо гормонҳояш кори дигар ғадудҳоро идора мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какую железу называют главной железой эндокринной системы?",
+   "options": [
+    "гипофиз",
+    "щитовидную железу",
+    "надпочечник",
+    "тимус"
+   ],
+   "answer": 0,
+   "explanation": "Гипофиз своими гормонами управляет работой других желёз.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Зиёд будани гормони рушд дар кӯдакӣ ба чӣ меорад?",
+   "options": [
+    "паканагӣ",
+    "гигантизм",
+    "диабет",
+    "ҷоғар"
+   ],
+   "answer": 1,
+   "explanation": "Агар гипофиз дар кӯдакӣ гормони рушдро аз ҳад зиёд диҳад, одам хеле баландқад мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Избыток гормона роста в детстве приводит к",
+   "options": [
+    "карликовости",
+    "гигантизму",
+    "диабету",
+    "зобу"
+   ],
+   "answer": 1,
+   "explanation": "Если гипофиз в детстве выделяет слишком много гормона роста, человек вырастает очень высоким.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Норасоии гормони рушд дар кӯдакӣ ба чӣ меорад?",
+   "options": [
+    "паканагӣ (нанизм)",
+    "гигантизм",
+    "акромегалия",
+    "диабет"
+   ],
+   "answer": 0,
+   "explanation": "Кам будани гормони рушд афзоиши баданро бозмедорад — паканагӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Недостаток гормона роста в детстве приводит к",
+   "options": [
+    "карликовости",
+    "гигантизму",
+    "акромегалии",
+    "диабету"
+   ],
+   "answer": 0,
+   "explanation": "Мало гормона роста — тело растёт медленно: карликовость.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гипофиз дар куҷо ҷойгир аст?",
+   "options": [
+    "дар гардан",
+    "болои гурдаҳо",
+    "дар асоси майнаи сар",
+    "дар ковокии шикам"
+   ],
+   "answer": 2,
+   "explanation": "Гипофиз — ғадуди хурд дар асоси майнаи сар; бо гипоталамус пайваст аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Где расположен гипофиз?",
+   "options": [
+    "на шее",
+    "над почками",
+    "у основания головного мозга",
+    "в брюшной полости"
+   ],
+   "answer": 2,
+   "explanation": "Гипофиз — маленькая железа у основания головного мозга, связана с гипоталамусом.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ғадудҳои дарунрез гормонҳоро ба куҷо хориҷ мекунанд?",
+   "options": [
+    "ба рӯи пӯст",
+    "бевосита ба хун",
+    "ба меъда",
+    "ба шуш"
+   ],
+   "answer": 1,
+   "explanation": "Ғадудҳои дарунрез мачро надоранд — гормонҳо рост ба хун мегузаранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Железы внутренней секреции выделяют гормоны",
+   "options": [
+    "на поверхность кожи",
+    "прямо в кровь",
+    "в желудок",
+    "в лёгкие"
+   ],
+   "answer": 1,
+   "explanation": "У желёз внутренней секреции нет протоков — гормоны идут прямо в кровь.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадоме аз инҳо ғадуди омехта (ҳам дарунрез, ҳам берунрез) аст?",
+   "options": [
+    "гипофиз",
+    "ғадуди сипаршакл",
+    "ғадуди арақ",
+    "ғадуди зери меъда"
+   ],
+   "answer": 3,
+   "explanation": "Ғадуди зери меъда ҳам шираи ҳозима ба рӯда, ҳам инсулин ба хун хориҷ мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая железа является железой смешанной секреции?",
+   "options": [
+    "гипофиз",
+    "щитовидная",
+    "потовая",
+    "поджелудочная"
+   ],
+   "answer": 3,
+   "explanation": "Поджелудочная выделяет и пищеварительный сок в кишечник, и инсулин в кровь.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Инсулин ба миқдори глюкоза дар хун чӣ таъсир дорад?",
+   "options": [
+    "кам мекунад",
+    "зиёд мекунад",
+    "таъсир намерасонад",
+    "ба нишоста табдил медиҳад дар меъда"
+   ],
+   "answer": 0,
+   "explanation": "Инсулин ба ҳуҷайраҳо кӯмак мекунад глюкозаро гиранд, бинобар ин қанди хун паст мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Как инсулин влияет на уровень глюкозы в крови?",
+   "options": [
+    "снижает",
+    "повышает",
+    "не влияет",
+    "превращает в крахмал в желудке"
+   ],
+   "answer": 0,
+   "explanation": "Инсулин помогает клеткам забирать глюкозу, поэтому сахар в крови снижается.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гормони зидди инсулин, ки қанди хунро зиёд мекунад:",
+   "options": [
+    "тироксин",
+    "вазопрессин",
+    "глюкагон",
+    "окситосин"
+   ],
+   "answer": 2,
+   "explanation": "Глюкагон ҳам дар ғадуди зери меъда ҳосил шуда, гликогени ҷигарро ба глюкоза табдил медиҳад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Гормон-антагонист инсулина, повышающий сахар в крови,",
+   "options": [
+    "тироксин",
+    "вазопрессин",
+    "глюкагон",
+    "окситоцин"
+   ],
+   "answer": 2,
+   "explanation": "Глюкагон тоже из поджелудочной; он превращает гликоген печени в глюкозу.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷоғари маҳаллӣ (эндемикӣ) дар минтақаҳои кӯҳӣ аз чӣ пайдо мешавад?",
+   "options": [
+    "норасоии оҳан",
+    "норасоии йод дар об ва ғизо",
+    "зиёдии калсий",
+    "норасоии витамини C"
+   ],
+   "answer": 1,
+   "explanation": "Дар бисёр минтақаҳои кӯҳӣ дар об йод кам аст, бинобар ин намаки йоддор истифода мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Эндемический зоб в горных районах возникает из-за",
+   "options": [
+    "нехватки железа",
+    "нехватки йода в воде и пище",
+    "избытка кальция",
+    "нехватки витамина C"
+   ],
+   "answer": 1,
+   "explanation": "Во многих горных районах в воде мало йода, поэтому используют йодированную соль.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гормонҳои ҷинсии мардона дар куҷо ҳосил мешаванд?",
+   "options": [
+    "тухмакҳо (семенникҳо)",
+    "тухмдонҳо",
+    "гипофиз",
+    "ғадуди сипаршакл"
+   ],
+   "answer": 0,
+   "explanation": "Тухмакҳо тестостерон ҳосил мекунанд, тухмдонҳо — эстрогенҳо.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Мужские половые гормоны образуются в",
+   "options": [
+    "семенниках",
+    "яичниках",
+    "гипофизе",
+    "щитовидной железе"
+   ],
+   "answer": 0,
+   "explanation": "Семенники вырабатывают тестостерон, яичники — эстрогены.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гормонҳо аз ферментҳо чӣ фарқ доранд?",
+   "options": [
+    "танҳо дар рӯда кор мекунанд",
+    "ғизоро ҳазм мекунанд",
+    "дар ҳама ҷо як хеланд",
+    "бо хун интиқол ёфта, кори узвҳоро танзим мекунанд"
+   ],
+   "answer": 3,
+   "explanation": "Гормонҳо «паёмбарони» химиявианд: бо хун ба узвҳо расида, кори онҳоро идора мекунанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Чем гормоны отличаются от ферментов?",
+   "options": [
+    "действуют только в кишечнике",
+    "переваривают пищу",
+    "везде одинаковы",
+    "переносятся кровью и регулируют работу органов"
+   ],
+   "answer": 3,
+   "explanation": "Гормоны — химические «сигналы»: с кровью доходят до органов и управляют их работой.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Зиёд будани тироксин (гипертиреоз) ба чӣ меорад?",
+   "options": [
+    "паст шудани мубодила ва фарбеҳӣ",
+    "тез шудани мубодила, лоғарӣ ва асабоният",
+    "диабет",
+    "паканагӣ"
+   ],
+   "answer": 1,
+   "explanation": "Тироксин мубодиларо тез мекунад; вақте ки зиёд аст, одам лоғар ва асабӣ мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Избыток тироксина приводит к",
+   "options": [
+    "замедлению обмена и ожирению",
+    "ускорению обмена, похуданию и раздражительности",
+    "диабету",
+    "карликовости"
+   ],
+   "answer": 1,
+   "explanation": "Тироксин ускоряет обмен веществ; при избытке человек худеет и становится раздражительным.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Норасоии тироксин дар кӯдакӣ ба кадом беморӣ меорад?",
+   "options": [
+    "гигантизм",
+    "диабет",
+    "кретинизм",
+    "нефрит"
+   ],
+   "answer": 2,
+   "explanation": "Бе тироксини кофӣ афзоиш ва инкишофи майнаи кӯдак суст мешавад — кретинизм.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · tg #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_endocrine",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Недостаток тироксина в детстве приводит к",
+   "options": [
+    "гигантизму",
+    "диабету",
+    "кретинизму",
+    "нефриту"
+   ],
+   "answer": 2,
+   "explanation": "Без достаточного тироксина у ребёнка задерживаются рост и развитие мозга — кретинизм.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_endocrine · ru #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Растаниҳои сабз дар экосистема кадом нақшро мебозанд?",
+   "options": [
+    "продусентҳо",
+    "консументҳо",
+    "редусентҳо",
+    "паразитҳо"
+   ],
+   "answer": 0,
+   "explanation": "Растаниҳо бо фотосинтез моддаҳои органикӣ месозанд — онҳо продусентҳо (истеҳсолкунандагон)-анд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Зелёные растения в экосистеме являются",
+   "options": [
+    "продуцентами",
+    "консументами",
+    "редуцентами",
+    "паразитами"
+   ],
+   "answer": 0,
+   "explanation": "Растения создают органические вещества фотосинтезом — это продуценты.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Бактерияҳо ва занбӯруғҳое, ки боқимондаҳои органикиро вайрон мекунанд, чӣ ном доранд?",
+   "options": [
+    "продусентҳо",
+    "консументҳои I тартиб",
+    "редусентҳо",
+    "консументҳои II тартиб"
+   ],
+   "answer": 2,
+   "explanation": "Редусентҳо моддаҳои мурдаро ба моддаҳои минералӣ табдил дода, ба хок бармегардонанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Бактерии и грибы, разлагающие органические остатки, —",
+   "options": [
+    "продуценты",
+    "консументы I порядка",
+    "редуценты",
+    "консументы II порядка"
+   ],
+   "answer": 2,
+   "explanation": "Редуценты разлагают мёртвую органику до минеральных веществ и возвращают их в почву.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Занҷири ғизоии дурустро муайян кунед.",
+   "options": [
+    "гург → харгӯш → алаф",
+    "алаф → харгӯш → гург",
+    "харгӯш → алаф → гург",
+    "алаф → гург → харгӯш"
+   ],
+   "answer": 1,
+   "explanation": "Занҷир аз растанӣ сар мешавад: алафро харгӯш мехӯрад, харгӯшро гург.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Укажите правильную цепь питания.",
+   "options": [
+    "волк → заяц → трава",
+    "трава → заяц → волк",
+    "заяц → трава → волк",
+    "трава → волк → заяц"
+   ],
+   "answer": 1,
+   "explanation": "Цепь начинается с растения: траву ест заяц, зайца — волк.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадоме аз инҳо омили абиотикӣ аст?",
+   "options": [
+    "рақобат",
+    "паразитизм",
+    "буридани ҷангал",
+    "ҳарорати ҳаво"
+   ],
+   "answer": 3,
+   "explanation": "Омилҳои абиотикӣ — омилҳои табиати ғайризинда: ҳарорат, рӯшноӣ, намӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какой из факторов абиотический?",
+   "options": [
+    "конкуренция",
+    "паразитизм",
+    "вырубка леса",
+    "температура воздуха"
+   ],
+   "answer": 3,
+   "explanation": "Абиотические факторы — факторы неживой природы: температура, свет, влажность.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Буридани ҷангал аз ҷониби одам ба кадом гурӯҳи омилҳо мансуб аст?",
+   "options": [
+    "абиотикӣ",
+    "биотикӣ",
+    "антропогенӣ",
+    "иқлимӣ"
+   ],
+   "answer": 2,
+   "explanation": "Ҳама таъсирҳои фаъолияти одам омилҳои антропогенӣ ном доранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Вырубка леса человеком относится к факторам",
+   "options": [
+    "абиотическим",
+    "биотическим",
+    "антропогенным",
+    "климатическим"
+   ],
+   "answer": 2,
+   "explanation": "Все воздействия деятельности человека — антропогенные факторы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳамзистии гулсанг (занбӯруғ ва алга), ки ҳарду аз он манфиат мегиранд, чӣ ном дорад?",
+   "options": [
+    "симбиоз (мутуализм)",
+    "паразитизм",
+    "рақобат",
+    "дарранда ва сайд"
+   ],
+   "answer": 0,
+   "explanation": "Дар симбиоз ҳар ду организм фоида мегиранд: алга ғизо месозад, занбӯруғ обро нигоҳ медорад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Взаимовыгодное сожительство гриба и водоросли в лишайнике —",
+   "options": [
+    "симбиоз (мутуализм)",
+    "паразитизм",
+    "конкуренция",
+    "хищничество"
+   ],
+   "answer": 0,
+   "explanation": "При симбиозе выигрывают оба: водоросль делает органику, гриб удерживает воду.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тахминан чанд фоизи энергия аз як сатҳи ғизоӣ ба сатҳи дигар мегузарад?",
+   "options": [
+    "1 %",
+    "10 %",
+    "50 %",
+    "90 %"
+   ],
+   "answer": 1,
+   "explanation": "Қоидаи 10 %: қисми зиёди энергия ба нафаскашӣ ва гармӣ сарф мешавад, танҳо ~10 % ба сатҳи навбатӣ мегузарад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Примерно какая доля энергии переходит с одного трофического уровня на следующий?",
+   "options": [
+    "1 %",
+    "10 %",
+    "50 %",
+    "90 %"
+   ],
+   "answer": 1,
+   "explanation": "Правило 10 %: большая часть энергии тратится на дыхание и тепло, дальше идёт ~10 %.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳамаи популятсияҳои намудҳои гуногун, ки дар як ҷой якҷоя зиндагӣ мекунанд, чӣ ном доранд?",
+   "options": [
+    "намуд",
+    "популятсия",
+    "биосфера",
+    "биотсеноз"
+   ],
+   "answer": 3,
+   "explanation": "Биотсеноз — маҷмӯи ҳамаи организмҳои зиндаи як маҳал (растанӣ, ҳайвон, микроб).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Совокупность популяций разных видов, живущих вместе на одной территории, —",
+   "options": [
+    "вид",
+    "популяция",
+    "биосфера",
+    "биоценоз"
+   ],
+   "answer": 3,
+   "explanation": "Биоценоз — все живые организмы одного места: растения, животные, микробы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Таълимот дар бораи биосфераро кӣ офаридааст?",
+   "options": [
+    "В. И. Вернадский",
+    "Ч. Дарвин",
+    "Г. Мендел",
+    "И. П. Павлов"
+   ],
+   "answer": 0,
+   "explanation": "В. И. Вернадский биосфераро ҳамчун қабати зиндаи Замин тавсиф кардааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Учение о биосфере создал",
+   "options": [
+    "В. И. Вернадский",
+    "Ч. Дарвин",
+    "Г. Мендель",
+    "И. П. Павлов"
+   ],
+   "answer": 0,
+   "explanation": "В. И. Вернадский описал биосферу как живую оболочку Земли.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Рақобат байни организмҳо кай аз ҳама сахт мешавад?",
+   "options": [
+    "вақте ки ғизо бисёр аст",
+    "байни намудҳои дур аз ҳам",
+    "вақте ки онҳо ба як захира (ғизо, ҷой) эҳтиёҷ доранд",
+    "ҳеҷ гоҳ"
+   ],
+   "answer": 2,
+   "explanation": "Ҳар қадар эҳтиёҷҳо ба ҳам монандтар бошанд, ҳамон қадар рақобат сахттар аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Конкуренция между организмами сильнее всего, когда",
+   "options": [
+    "пищи много",
+    "виды далеки друг от друга",
+    "им нужен один и тот же ресурс (пища, место)",
+    "никогда"
+   ],
+   "answer": 2,
+   "explanation": "Чем больше похожи потребности, тем жёстче конкуренция.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гази асосие, ки «таъсири гулхона» ба вуҷуд меорад:",
+   "options": [
+    "оксиген",
+    "гази карбонат (CO₂)",
+    "нитроген",
+    "гелий"
+   ],
+   "answer": 1,
+   "explanation": "CO₂ гармиро аз Замин нагузошта, ҳаворо гарм мекунад; сӯзонидани ангишт ва нафт онро зиёд мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.ecology",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Главный газ, создающий парниковый эффект, —",
+   "options": [
+    "кислород",
+    "углекислый газ (CO₂)",
+    "азот",
+    "гелий"
+   ],
+   "answer": 1,
+   "explanation": "CO₂ удерживает тепло Земли и нагревает атмосферу; сжигание угля и нефти увеличивает его количество.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.ecology · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳуҷайраи асаб чӣ ном дорад?",
+   "options": [
+    "нефрон",
+    "нейрон",
+    "эритросит",
+    "алвеола"
+   ],
+   "answer": 1,
+   "explanation": "Нейрон — ҳуҷайраи асаб, ки импулсҳоро қабул ва интиқол медиҳад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Нервная клетка называется",
+   "options": [
+    "нефрон",
+    "нейрон",
+    "эритроцит",
+    "альвеола"
+   ],
+   "answer": 1,
+   "explanation": "Нейрон — нервная клетка, которая принимает и передаёт импульсы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Шохаи дарози нейрон, ки импулсро аз ҷисми ҳуҷайра мебарад:",
+   "options": [
+    "аксон",
+    "дендрит",
+    "синапс",
+    "ресептор"
+   ],
+   "answer": 0,
+   "explanation": "Аксон импулсро аз ҷисми нейрон ба ҳуҷайраи дигар мебарад; дендритҳо — ба ҷисм меоранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Длинный отросток нейрона, проводящий импульс от тела клетки, —",
+   "options": [
+    "аксон",
+    "дендрит",
+    "синапс",
+    "рецептор"
+   ],
+   "answer": 0,
+   "explanation": "Аксон несёт импульс от тела нейрона к другой клетке; дендриты — к телу.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷои пайвастшавии ду нейрон чӣ ном дорад?",
+   "options": [
+    "аксон",
+    "ганглий",
+    "синапс",
+    "ресептор"
+   ],
+   "answer": 2,
+   "explanation": "Дар синапс импулс бо ёрии моддаҳои химиявӣ (медиаторҳо) ба нейрони дигар мегузарад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Место контакта двух нейронов называется",
+   "options": [
+    "аксон",
+    "ганглий",
+    "синапс",
+    "рецептор"
+   ],
+   "answer": 2,
+   "explanation": "В синапсе импульс передаётся следующему нейрону с помощью химических веществ (медиаторов).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Мувозинат ва ҳамоҳангии ҳаракатҳоро кадом қисми майна идора мекунад?",
+   "options": [
+    "мағзи дароз",
+    "мағзча",
+    "нимкураҳои калон",
+    "мағзи миёна"
+   ],
+   "answer": 1,
+   "explanation": "Мағзча ҳаракатҳоро дақиқ ва ҳамоҳанг мекунад; осеби он ба ноустуворӣ меорад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Равновесие и координацию движений обеспечивает",
+   "options": [
+    "продолговатый мозг",
+    "мозжечок",
+    "большие полушария",
+    "средний мозг"
+   ],
+   "answer": 1,
+   "explanation": "Мозжечок делает движения точными и согласованными; при его повреждении теряется равновесие.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Марказҳои нафаскашӣ ва кори дил дар кадом қисми майна ҷойгиранд?",
+   "options": [
+    "мағзи дароз",
+    "мағзча",
+    "пӯстлохи нимкураҳо",
+    "мағзи мобайнӣ"
+   ],
+   "answer": 0,
+   "explanation": "Мағзи дароз нафаскашӣ, задани дил, фурӯбарӣ ва сулфаро идора мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Центры дыхания и работы сердца находятся в",
+   "options": [
+    "продолговатом мозге",
+    "мозжечке",
+    "коре больших полушарий",
+    "промежуточном мозге"
+   ],
+   "answer": 0,
+   "explanation": "Продолговатый мозг управляет дыханием, сердцебиением, глотанием, кашлем.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Роҳи импулс аз ресептор то узви иҷрокунанда чӣ ном дорад?",
+   "options": [
+    "синапс",
+    "нейрон",
+    "асаб",
+    "камони рефлекс"
+   ],
+   "answer": 3,
+   "explanation": "Камони рефлекс: ресептор → нейрони ҳассос → марказ → нейрони ҳаракатӣ → узви иҷрокунанда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Путь импульса от рецептора до рабочего органа называется",
+   "options": [
+    "синапс",
+    "нейрон",
+    "нерв",
+    "рефлекторная дуга"
+   ],
+   "answer": 3,
+   "explanation": "Рефлекторная дуга: рецептор → чувствительный нейрон → центр → двигательный нейрон → орган.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷудо шудани шираи даҳон ҳангоми дидани ғизои маъмул кадом рефлекс аст?",
+   "options": [
+    "модарзодӣ (бешарт)",
+    "рефлекси зону",
+    "шартӣ",
+    "рефлекси пешоб"
+   ],
+   "answer": 2,
+   "explanation": "Ин рефлекс дар ҳаёт, аз таҷриба пайдо шудааст — шартӣ аст (И. П. Павлов).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Слюноотделение при виде знакомой еды — это рефлекс",
+   "options": [
+    "безусловный (врождённый)",
+    "коленный",
+    "условный",
+    "мочеиспускательный"
+   ],
+   "answer": 2,
+   "explanation": "Этот рефлекс приобретён на опыте жизни — условный (И. П. Павлов).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ресепторҳои рӯшноӣ (чӯбчаҳо ва колбачаҳо) дар кадом пардаи чашм ҷойгиранд?",
+   "options": [
+    "пардаи сафеда",
+    "тӯрпарда (ретина)",
+    "қарнияи чашм",
+    "пардаи рангин"
+   ],
+   "answer": 1,
+   "explanation": "Тӯрпарда рӯшноиро қабул мекунад; чӯбчаҳо — дар торикӣ, колбачаҳо — рангҳоро.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Фоторецепторы (палочки и колбочки) находятся в",
+   "options": [
+    "белочной оболочке",
+    "сетчатке",
+    "роговице",
+    "радужке"
+   ],
+   "answer": 1,
+   "explanation": "Сетчатка воспринимает свет: палочки — в сумерках, колбочки — цвета.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ресепторҳои мувозинат дар куҷо ҷойгиранд?",
+   "options": [
+    "дар гӯши дарунӣ",
+    "дар гӯши берунӣ",
+    "дар пардаи нағора",
+    "дар бинӣ"
+   ],
+   "answer": 0,
+   "explanation": "Узви мувозинат (дастгоҳи вестибулярӣ) дар гӯши дарунӣ, дар паҳлӯи ҳалазун ҷойгир аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.human_nervous",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Рецепторы равновесия расположены",
+   "options": [
+    "во внутреннем ухе",
+    "в наружном ухе",
+    "в барабанной перепонке",
+    "в носу"
+   ],
+   "answer": 0,
+   "explanation": "Вестибулярный аппарат находится во внутреннем ухе, рядом с улиткой.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.human_nervous · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом организмҳо сохти ҳуҷайравӣ надоранд?",
+   "options": [
+    "бактерияҳо",
+    "вирусҳо",
+    "занбӯруғҳо",
+    "алгаҳо"
+   ],
+   "answer": 1,
+   "explanation": "Вирус танҳо аз кислотаи нуклеинӣ ва пӯшиши сафедагӣ иборат аст ва берун аз ҳуҷайра зиндагӣ карда наметавонад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какие организмы не имеют клеточного строения?",
+   "options": [
+    "бактерии",
+    "вирусы",
+    "грибы",
+    "водоросли"
+   ],
+   "answer": 1,
+   "explanation": "Вирус — это нуклеиновая кислота в белковой оболочке; вне клетки он не размножается.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Бактерияҳо ба кадом гурӯҳи организмҳо мансубанд?",
+   "options": [
+    "прокариотҳо (ядро надоранд)",
+    "эукариотҳо",
+    "вирусҳо",
+    "бисёрҳуҷайраҳо"
+   ],
+   "answer": 0,
+   "explanation": "Дар бактерияҳо ядрои ташаккулёфта нест — ДНК бевосита дар ситоплазма аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Бактерии относятся к",
+   "options": [
+    "прокариотам (нет ядра)",
+    "эукариотам",
+    "вирусам",
+    "многоклеточным"
+   ],
+   "answer": 0,
+   "explanation": "У бактерий нет оформленного ядра — ДНК лежит прямо в цитоплазме.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Вирусҳое, ки бактерияҳоро нест мекунанд, чӣ ном доранд?",
+   "options": [
+    "ретровирусҳо",
+    "спораҳо",
+    "бактериофагҳо",
+    "антибиотикҳо"
+   ],
+   "answer": 2,
+   "explanation": "«Фаг» — хӯранда: бактериофаг ба бактерия ворид шуда, онро нобуд мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Вирусы, поражающие бактерии, называются",
+   "options": [
+    "ретровирусы",
+    "споры",
+    "бактериофаги",
+    "антибиотики"
+   ],
+   "answer": 2,
+   "explanation": "«Фаг» — пожиратель: бактериофаг проникает в бактерию и разрушает её.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Бактерияҳо дар шароити номусоид чӣ ҳосил мекунанд?",
+   "options": [
+    "тухм",
+    "гамета",
+    "мева",
+    "спора"
+   ],
+   "answer": 3,
+   "explanation": "Спора — ҳолати оромии бактерия бо пӯшиши ғафс; вай гармӣ ва хушкиро тоқат мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "При неблагоприятных условиях бактерии образуют",
+   "options": [
+    "семена",
+    "гаметы",
+    "плоды",
+    "споры"
+   ],
+   "answer": 3,
+   "explanation": "Спора — покоящаяся форма бактерии с толстой оболочкой; переживает жару и засуху.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Антибиотикҳо бар зидди кадом организмҳо таъсирнок нестанд?",
+   "options": [
+    "бактерияҳо",
+    "вирусҳо",
+    "бактерияҳои дар рӯда",
+    "бактерияҳои ангина"
+   ],
+   "answer": 1,
+   "explanation": "Антибиотикҳо ҳуҷайраи бактерияро вайрон мекунанд; вирус ҳуҷайра надорад, бинобар ин грипп бо антибиотик табобат намешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Антибиотики не действуют на",
+   "options": [
+    "бактерии",
+    "вирусы",
+    "кишечные бактерии",
+    "возбудителей ангины"
+   ],
+   "answer": 1,
+   "explanation": "Антибиотики разрушают бактериальную клетку; у вируса клетки нет, поэтому грипп ими не лечат.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Бактерияҳои ширтуршкунанда дар кадом истеҳсолот истифода мешаванд?",
+   "options": [
+    "тайёр кардани кефир ва ҷурғот",
+    "истеҳсоли қанд",
+    "гудохтани металл",
+    "тайёр кардани нон бе хамиртуруш"
+   ],
+   "answer": 0,
+   "explanation": "Бактерияҳои ширтуршкунанда қанди ширро ба кислотаи шир табдил медиҳанд — ҷурғот ва кефир ҳосил мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Молочнокислые бактерии используют для",
+   "options": [
+    "приготовления кефира и йогурта",
+    "производства сахара",
+    "плавки металлов",
+    "выпечки хлеба без дрожжей"
+   ],
+   "answer": 0,
+   "explanation": "Молочнокислые бактерии превращают молочный сахар в молочную кислоту — получается кефир, йогурт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Бактерияҳои гиреҳак дар решаҳои лӯбиёгиҳо чӣ фоида меоранд?",
+   "options": [
+    "оксигенро ҷаббида мегиранд",
+    "гази карбонатро фурӯ мебаранд",
+    "нитрогени ҳаворо пайваст мекунанд",
+    "фотосинтез мекунанд"
+   ],
+   "answer": 2,
+   "explanation": "Онҳо нитрогени ҳаворо ба пайвастҳое табдил медиҳанд, ки растанӣ метавонад истифода барад; хок ҳосилхез мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Клубеньковые бактерии на корнях бобовых полезны тем, что",
+   "options": [
+    "поглощают кислород",
+    "поглощают углекислый газ",
+    "связывают азот воздуха",
+    "осуществляют фотосинтез"
+   ],
+   "answer": 2,
+   "explanation": "Они превращают азот воздуха в соединения, доступные растению, — почва становится плодороднее.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Вирус кай зиндагии фаъол мегузаронад ва зиёд мешавад?",
+   "options": [
+    "дар об",
+    "дар хок",
+    "дар ҳаво",
+    "танҳо дар дохили ҳуҷайраи зинда"
+   ],
+   "answer": 3,
+   "explanation": "Вирус метаболизми худро надорад, бинобар ин танҳо дар ҳуҷайраи соҳиб зиёд мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.microbes",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Вирус проявляет свойства живого и размножается",
+   "options": [
+    "в воде",
+    "в почве",
+    "в воздухе",
+    "только внутри живой клетки"
+   ],
+   "answer": 3,
+   "explanation": "У вируса нет собственного обмена веществ, поэтому он размножается только в клетке-хозяине.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.microbes · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тағйироти ногаҳонии ирсии генҳо ё хромосомаҳо чӣ ном дорад?",
+   "options": [
+    "мутатсия",
+    "модификатсия",
+    "гибридизатсия",
+    "селексия"
+   ],
+   "answer": 0,
+   "explanation": "Мутатсия маводи ирсиро тағйир медиҳад, бинобар ин ба насл мегузарад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Внезапное наследственное изменение генов или хромосом —",
+   "options": [
+    "мутация",
+    "модификация",
+    "гибридизация",
+    "селекция"
+   ],
+   "answer": 0,
+   "explanation": "Мутация меняет наследственный материал, поэтому передаётся потомкам.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Офтобсӯхта шудани пӯст дар тобистон кадом намуди тағйирпазирӣ аст?",
+   "options": [
+    "мутатсионӣ",
+    "модификатсионӣ",
+    "комбинативӣ",
+    "ирсӣ"
+   ],
+   "answer": 1,
+   "explanation": "Ин тағйир танҳо аз муҳит аст, генҳо тағйир намеёбанд ва ба фарзандон намегузарад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Загар кожи летом — пример изменчивости",
+   "options": [
+    "мутационной",
+    "модификационной",
+    "комбинативной",
+    "наследственной"
+   ],
+   "answer": 1,
+   "explanation": "Изменение вызвано средой, гены не меняются, потомкам не передаётся.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳудуди тағйирёбии аломат зери таъсири муҳит чӣ ном дорад?",
+   "options": [
+    "генотип",
+    "мутатсия",
+    "меъёри аксуламал",
+    "популятсия"
+   ],
+   "answer": 2,
+   "explanation": "Меъёри аксуламал аз генотип вобаста аст: муҳит аломатро танҳо дар ҳамин ҳудуд тағйир медиҳад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Пределы изменения признака под влиянием среды называются",
+   "options": [
+    "генотипом",
+    "мутацией",
+    "нормой реакции",
+    "популяцией"
+   ],
+   "answer": 2,
+   "explanation": "Норма реакции задана генотипом: среда меняет признак только в этих пределах.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Зиёд шудани шумораи маҷмӯаҳои хромосомаҳо (масалан 3n, 4n) чӣ ном дорад?",
+   "options": [
+    "гетерозис",
+    "модификатсия",
+    "инбридинг",
+    "полиплоидия"
+   ],
+   "answer": 3,
+   "explanation": "Растаниҳои полиплоидӣ аксар вақт калонтар ва серҳосилтаранд; дар селексия истифода мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Кратное увеличение числа наборов хромосом (3n, 4n) называется",
+   "options": [
+    "гетерозис",
+    "модификация",
+    "инбридинг",
+    "полиплоидия"
+   ],
+   "answer": 3,
+   "explanation": "Полиплоидные растения часто крупнее и урожайнее, их используют в селекции.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тағйирпазирии комбинативӣ аз чӣ ба вуҷуд меояд?",
+   "options": [
+    "таъсири ҳарорат",
+    "омехташавии генҳои падару модар ҳангоми афзоиши ҷинсӣ",
+    "нурҳои радиоактивӣ",
+    "ғизо"
+   ],
+   "answer": 1,
+   "explanation": "Ҳангоми мейоз ва бордоршавӣ генҳо бо таркибҳои нав ҷамъ меоянд, бинобар ин фарзандон гуногунанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Комбинативная изменчивость возникает из-за",
+   "options": [
+    "влияния температуры",
+    "перекомбинации генов родителей при половом размножении",
+    "радиоактивного излучения",
+    "питания"
+   ],
+   "answer": 1,
+   "explanation": "При мейозе и оплодотворении гены собираются в новых сочетаниях, поэтому дети разные.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ихтисоси ҷисмонӣ ва неруи зиёди дурагаҳои насли аввал чӣ ном дорад?",
+   "options": [
+    "гетерозис",
+    "полиплоидия",
+    "мутатсия",
+    "модификатсия"
+   ],
+   "answer": 0,
+   "explanation": "Гетерозис — «қуввати дурага»: насли аввал аз ҳарду волид қавитар аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "bio.variation",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Повышенная жизнеспособность и мощность гибридов первого поколения —",
+   "options": [
+    "гетерозис",
+    "полиплоидия",
+    "мутация",
+    "модификация"
+   ],
+   "answer": 0,
+   "explanation": "Гетерозис — «гибридная сила»: первое поколение сильнее обоих родителей.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · bio.variation · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

@@ -1,0 +1,1084 @@
+{
+ "questions": [
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Китоби муқаддаси дини зардуштӣ чӣ ном дорад?",
+   "options": [
+    "«Авесто»",
+    "«Шоҳнома»",
+    "«Ведаҳо»",
+    "«Таврот»"
+   ],
+   "answer": 0,
+   "explanation": "«Авесто» — қадимтарин ёдгории хаттии ниёгони тоҷикон ва китоби муқаддаси зардуштиён.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Священная книга зороастризма —",
+   "options": [
+    "«Авеста»",
+    "«Шахнаме»",
+    "«Веды»",
+    "«Тора»"
+   ],
+   "answer": 0,
+   "explanation": "«Авеста» — древнейший письменный памятник предков таджиков и священная книга зороастрийцев.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пайғамбари дини зардуштӣ кист?",
+   "options": [
+    "Куруш",
+    "Кова",
+    "Зардушт",
+    "Ҷамшед"
+   ],
+   "answer": 2,
+   "explanation": "Дин ба номи Зардушт (Заратуштра) — асосгузори он — ном гирифтааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Пророк зороастризма —",
+   "options": [
+    "Кир",
+    "Кова",
+    "Заратуштра (Зороастр)",
+    "Джамшид"
+   ],
+   "answer": 2,
+   "explanation": "Религия названа по имени основателя — Заратуштры (Зороастра).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар дини зардуштӣ кадом унсур муқаддас шуморида мешуд?",
+   "options": [
+    "об",
+    "оташ",
+    "замин",
+    "ҳаво"
+   ],
+   "answer": 1,
+   "explanation": "Оташ рамзи покӣ ва рӯшноӣ буд; дар оташкадаҳо оташ доимо месӯхт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая стихия считалась в зороастризме священной?",
+   "options": [
+    "вода",
+    "огонь",
+    "земля",
+    "воздух"
+   ],
+   "answer": 1,
+   "explanation": "Огонь — символ чистоты и света; в храмах огня он горел постоянно.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Мувофиқи ривоятҳо, нахустин сулолаи шоҳони ориёӣ чӣ ном дошт?",
+   "options": [
+    "Сосониён",
+    "Ҳахоманишиён",
+    "Кайониён",
+    "Пешдодиён"
+   ],
+   "answer": 3,
+   "explanation": "Дар «Авесто» ва «Шоҳнома» аввал Пешдодиён (Ҳушанг, Ҷамшед, Фаридун), баъд Кайониён меоянд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Согласно преданиям, первая династия арийских царей —",
+   "options": [
+    "Сасаниды",
+    "Ахемениды",
+    "Кейаниды",
+    "Пешдадиды"
+   ],
+   "answer": 3,
+   "explanation": "В «Авесте» и «Шахнаме» сначала Пешдадиды (Хушанг, Джамшид, Фаридун), затем Кейаниды.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Шаҳраки қадимаи наздики Панҷакент, ки ба Мероси ҷаҳонии ЮНЕСКО дохил шудааст:",
+   "options": [
+    "Саразм",
+    "Ҳулбук",
+    "Тахти Сангин",
+    "Мунчоқтеппа"
+   ],
+   "answer": 0,
+   "explanation": "Саразм — маркази зироаткорон ва металлургҳо дар ҳазорсолаҳои IV–II то милод; соли 2010 ба ЮНЕСКО дохил шуд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Древнее поселение у Пенджикента, включённое в Список всемирного наследия ЮНЕСКО, —",
+   "options": [
+    "Саразм",
+    "Хульбук",
+    "Тахти-Сангин",
+    "Мунчактепа"
+   ],
+   "answer": 0,
+   "explanation": "Саразм — центр земледельцев и металлургов IV–II тысячелетий до н. э.; внесён в список ЮНЕСКО в 2010 году.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ганҷинаи Амударё (Ганҷинаи Окс) ҳоло дар куҷо нигоҳ дошта мешавад?",
+   "options": [
+    "Осорхонаи миллии Тоҷикистон",
+    "Осорхонаи Бритониё (Лондон)",
+    "Эрмитаж",
+    "Лувр"
+   ],
+   "answer": 1,
+   "explanation": "Ганҷина соли 1877 дар Тахти Қубод ёфт шуда, ба Бритониё бурда шудааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Где сейчас хранится Амударьинский клад (клад Окса)?",
+   "options": [
+    "в Национальном музее Таджикистана",
+    "в Британском музее (Лондон)",
+    "в Эрмитаже",
+    "в Лувре"
+   ],
+   "answer": 1,
+   "explanation": "Клад найден в 1877 году у Тахти-Кубада и вывезен в Великобританию.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Маркази Суғди қадим кадом шаҳр буд?",
+   "options": [
+    "Бохтар",
+    "Марв",
+    "Мароқанд (Самарқанд)",
+    "Хуҷанд"
+   ],
+   "answer": 2,
+   "explanation": "Мароқанд — Самарқанди имрӯза — пойтахти Суғди қадим буд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Центром древнего Согда был город",
+   "options": [
+    "Бактры",
+    "Мерв",
+    "Мараканда (Самарканд)",
+    "Худжанд"
+   ],
+   "answer": 2,
+   "explanation": "Мараканда — современный Самарканд — была столицей древнего Согда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пойтахти Бохтари қадим кадом шаҳр буд?",
+   "options": [
+    "Мароқанд",
+    "Панҷакент",
+    "Ҳирот",
+    "Бохтар (Балх)"
+   ],
+   "answer": 3,
+   "explanation": "Бохтар (Балхи баъдӣ) маркази вилояти Бохтар дар соҳилҳои Амударё буд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Столица древней Бактрии —",
+   "options": [
+    "Мараканда",
+    "Пенджикент",
+    "Герат",
+    "Бактры (Балх)"
+   ],
+   "answer": 3,
+   "explanation": "Бактры (позднее Балх) — центр Бактрии на берегах Амударьи.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Сакҳо кӣ буданд?",
+   "options": [
+    "қабилаҳои кӯчманчии эронизабон",
+    "юнониён",
+    "арабҳо",
+    "мӯғулҳо"
+   ],
+   "answer": 0,
+   "explanation": "Сакҳо — қабилаҳои кӯчманчии эронизабони даштҳо ва кӯҳҳои Осиёи Миёна, аз ҷумла Помир.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Саки — это",
+   "options": [
+    "кочевые ираноязычные племена",
+    "греки",
+    "арабы",
+    "монголы"
+   ],
+   "answer": 0,
+   "explanation": "Саки — ираноязычные кочевые племена степей и гор Средней Азии, в том числе Памира.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Машғулияти асосии ориёиҳои қадим чӣ буд?",
+   "options": [
+    "тиҷорати баҳрӣ",
+    "чорводорӣ ва кишоварзӣ",
+    "саноат",
+    "моҳигирии уқёнусӣ"
+   ],
+   "answer": 1,
+   "explanation": "Ориёиҳо чорво мепарвариданд ва замин кишт мекарданд; «Авесто» меҳнати деҳқонро ситоиш мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основные занятия древних ариев —",
+   "options": [
+    "морская торговля",
+    "скотоводство и земледелие",
+    "промышленность",
+    "океанское рыболовство"
+   ],
+   "answer": 1,
+   "explanation": "Арии разводили скот и обрабатывали землю; «Авеста» восхваляет труд земледельца.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пас аз Пешдодиён кадом сулола ҳукмронӣ кардааст (тибқи ривоятҳо)?",
+   "options": [
+    "Сомониён",
+    "Сосониён",
+    "Кайониён",
+    "Ашкониён"
+   ],
+   "answer": 2,
+   "explanation": "Ривоятҳо: Пешдодиён → Кайониён (Кайқубод, Кайковус, Кайхусрав…).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.ancient",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая династия, по преданиям, правила после Пешдадидов?",
+   "options": [
+    "Саманиды",
+    "Сасаниды",
+    "Кейаниды",
+    "Аршакиды"
+   ],
+   "answer": 2,
+   "explanation": "По преданиям: Пешдадиды → Кейаниды (Кей-Кубад, Кей-Кавус, Кей-Хосров…).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.ancient · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Машҳуртарин подшоҳи давлати Кушониён кист?",
+   "options": [
+    "Доро",
+    "Канишка",
+    "Искандар",
+    "Ардашер"
+   ],
+   "answer": 1,
+   "explanation": "Дар замони Канишка (асри II) давлати Кушониён ба авҷи қудрат расид.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самый известный царь Кушанского царства —",
+   "options": [
+    "Дарий",
+    "Канишка",
+    "Александр",
+    "Ардашир"
+   ],
+   "answer": 1,
+   "explanation": "При Канишке (II век) Кушанское царство достигло расцвета.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар давраи Кушониён кадом дин васеъ паҳн шуд?",
+   "options": [
+    "ислом",
+    "масеҳият",
+    "буддоӣ",
+    "яҳудӣ"
+   ],
+   "answer": 2,
+   "explanation": "Канишка буддоиро дастгирӣ мекард; ёдгориҳо — Аҷинатеппа (Буддои хуфта) ва дигарон.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая религия широко распространилась в Кушанскую эпоху?",
+   "options": [
+    "ислам",
+    "христианство",
+    "буддизм",
+    "иудаизм"
+   ],
+   "answer": 2,
+   "explanation": "Канишка покровительствовал буддизму; памятники — Аджинатепа (Спящий Будда) и др.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Давлати Юнону Бохтарро кӣ таъсис дод?",
+   "options": [
+    "Диодот",
+    "Селевк",
+    "Искандар",
+    "Ашк"
+   ],
+   "answer": 0,
+   "explanation": "Тақрибан соли 250 то милод ҳокими Бохтар Диодот аз Селевкиён ҷудо шуда, давлати мустақил сохт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основатель Греко-Бактрийского царства —",
+   "options": [
+    "Диодот",
+    "Селевк",
+    "Александр",
+    "Аршак"
+   ],
+   "answer": 0,
+   "explanation": "Около 250 г. до н. э. сатрап Бактрии Диодот отделился от Селевкидов и создал независимое царство.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Асосгузори давлати Ашкониён (Порт) кист?",
+   "options": [
+    "Диодот",
+    "Канишка",
+    "Куруш",
+    "Ашк (Аршак)"
+   ],
+   "answer": 3,
+   "explanation": "Сулола ба номи Ашк — асосгузор — Ашкониён ном гирифтааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основатель Парфянского (Аршакидского) государства —",
+   "options": [
+    "Диодот",
+    "Канишка",
+    "Кир",
+    "Аршак"
+   ],
+   "answer": 3,
+   "explanation": "Династия названа Аршакидами по имени основателя — Аршака.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Давлати Кушониён дар кадом асрҳо вуҷуд дошт?",
+   "options": [
+    "асрҳои VI–IV то милод",
+    "асрҳои I–III милодӣ",
+    "асрҳои IX–X",
+    "асрҳои XIII–XIV"
+   ],
+   "answer": 1,
+   "explanation": "Кушониён дар асрҳои I–III-и милодӣ яке аз чор империяи бузурги ҷаҳон буданд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Кушанское царство существовало в",
+   "options": [
+    "VI–IV вв. до н. э.",
+    "I–III вв. н. э.",
+    "IX–X вв.",
+    "XIII–XIV вв."
+   ],
+   "answer": 1,
+   "explanation": "В I–III веках н. э. Кушаны были одной из четырёх великих держав мира.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Давлати Селевкиён пас аз марги кӣ ташкил ёфт?",
+   "options": [
+    "Куруши Кабир",
+    "Канишка",
+    "Искандари Мақдунӣ",
+    "Дорои III"
+   ],
+   "answer": 2,
+   "explanation": "Пас аз марги Искандар (323 то милод) саркардаи ӯ Селевк ҳокими қисми шарқии империя шуд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Государство Селевкидов образовалось после смерти",
+   "options": [
+    "Кира Великого",
+    "Канишки",
+    "Александра Македонского",
+    "Дария III"
+   ],
+   "answer": 2,
+   "explanation": "После смерти Александра (323 г. до н. э.) его полководец Селевк стал правителем восточной части империи.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кушониён аз кадом қабилаҳо ба вуҷуд омаданд?",
+   "options": [
+    "юечжиҳо",
+    "арабҳо",
+    "туркҳои салҷуқӣ",
+    "мӯғулҳо"
+   ],
+   "answer": 0,
+   "explanation": "Юечжиҳо аз шимоли Чин ба Бохтар омада, баъдтар давлати Кушониёнро бунёд карданд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Кушаны произошли от племён",
+   "options": [
+    "юэчжи",
+    "арабов",
+    "тюрков-сельджуков",
+    "монголов"
+   ],
+   "answer": 0,
+   "explanation": "Юэчжи пришли в Бактрию с севера Китая и позднее создали Кушанское царство.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Роҳи бузурги тиҷоратии Чин бо ғарб, ки аз қаламрави Кушониён мегузашт:",
+   "options": [
+    "Роҳи кахрабо",
+    "Роҳи ҳинду",
+    "Роҳи нафт",
+    "Роҳи бузурги абрешим"
+   ],
+   "answer": 3,
+   "explanation": "Аз Роҳи абрешим абрешим, ҷавоҳирот ва ғояҳо (буддоӣ) интиқол меёфтанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Великий торговый путь из Китая на запад, проходивший через Кушанское царство, —",
+   "options": [
+    "Янтарный путь",
+    "Путь в Индию",
+    "Нефтяной путь",
+    "Великий шёлковый путь"
+   ],
+   "answer": 3,
+   "explanation": "По Шёлковому пути везли шёлк, драгоценности и распространялись идеи (буддизм).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пойтахти Канишка кадом шаҳр буд?",
+   "options": [
+    "Мароқанд",
+    "Пурушапура (Пешовар)",
+    "Тайсафун",
+    "Бухоро"
+   ],
+   "answer": 1,
+   "explanation": "Канишка аз Пурушапура (Пешовари ҳозира) ҳукмронӣ мекард.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.kushans",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Столицей Канишки был город",
+   "options": [
+    "Мараканда",
+    "Пурушапура (Пешавар)",
+    "Ктесифон",
+    "Бухара"
+   ],
+   "answer": 1,
+   "explanation": "Канишка правил из Пурушапуры (современного Пешавара).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.kushans · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Асосгузори сулолаи Сосониён кист?",
+   "options": [
+    "Ардашери Бобакон",
+    "Хусрави Анӯшервон",
+    "Шопури I",
+    "Яздигурди III"
+   ],
+   "answer": 0,
+   "explanation": "Ардашер соли 224 Ашкониёнро шикаст дода, давлати Сосониёнро бунёд кард.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основатель династии Сасанидов —",
+   "options": [
+    "Ардашир Папакан",
+    "Хосров Ануширван",
+    "Шапур I",
+    "Йездигерд III"
+   ],
+   "answer": 0,
+   "explanation": "Ардашир в 224 году разбил Аршакидов и основал государство Сасанидов.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дини давлатии Сосониён кадом буд?",
+   "options": [
+    "буддоӣ",
+    "ислом",
+    "зардуштӣ",
+    "масеҳӣ"
+   ],
+   "answer": 2,
+   "explanation": "Сосониён зардуштиро дини давлатӣ эълон карда, коҳинони оташкадаҳоро дастгирӣ мекарданд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Государственная религия Сасанидов —",
+   "options": [
+    "буддизм",
+    "ислам",
+    "зороастризм",
+    "христианство"
+   ],
+   "answer": 2,
+   "explanation": "Сасаниды объявили зороастризм государственной религией и опирались на жрецов храмов огня.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳаракати Маздак дар замони кадом шоҳ ба амал омад?",
+   "options": [
+    "Ардашер",
+    "Қубод I",
+    "Шопури II",
+    "Яздигурди III"
+   ],
+   "answer": 1,
+   "explanation": "Маздак дар охири асри V баробарии молу мулкро талаб мекард; Қубод I дар аввал ӯро дастгирӣ кард.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Движение маздакитов возникло при шахе",
+   "options": [
+    "Ардашире",
+    "Каваде I",
+    "Шапуре II",
+    "Йездигерде III"
+   ],
+   "answer": 1,
+   "explanation": "Маздак в конце V века требовал имущественного равенства; Кавад I сначала его поддержал.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳокими Суғд, ки ба арабҳо муқобилат кард ва ҳуҷҷатҳояш дар кӯҳи Муғ ёфт шудаанд:",
+   "options": [
+    "Спитамен",
+    "Муқаннаъ",
+    "Абӯмуслим",
+    "Деваштич"
+   ],
+   "answer": 3,
+   "explanation": "Деваштич — ҳокими Панҷакент; соли 722 арабҳо ӯро асир карданд. Бойгонии ӯ дар кӯҳи Муғ ёфт шуд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Правитель Согда, сопротивлявшийся арабам, чей архив найден на горе Муг, —",
+   "options": [
+    "Спитамен",
+    "Муканна",
+    "Абу Муслим",
+    "Деваштич"
+   ],
+   "answer": 3,
+   "explanation": "Деваштич — правитель Пенджикента; в 722 году арабы его пленили. Его архив найден на горе Муг.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Подшоҳи сосонӣ, ки бо ислоҳот ва адолат машҳур аст (асри VI):",
+   "options": [
+    "Хусрави Анӯшервон",
+    "Ардашер",
+    "Яздигурди III",
+    "Баҳроми Гӯр"
+   ],
+   "answer": 0,
+   "explanation": "Хусрави I Анӯшервон андозҳоро ислоҳ кард; дар ривоятҳо ӯ рамзи адолат аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Сасанидский шах VI века, прославившийся реформами и справедливостью, —",
+   "options": [
+    "Хосров I Ануширван",
+    "Ардашир",
+    "Йездигерд III",
+    "Бахрам Гур"
+   ],
+   "answer": 0,
+   "explanation": "Хосров I Ануширван провёл налоговую реформу; в преданиях он символ справедливости.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳайтолиён дар кадом асрҳо дар Осиёи Миёна давлат доштанд?",
+   "options": [
+    "асрҳои II–I то милод",
+    "асрҳои IX–X",
+    "асрҳои V–VI",
+    "асрҳои XII–XIII"
+   ],
+   "answer": 2,
+   "explanation": "Ҳайтолиён дар асрҳои V–VI давлати калон сохта, ҳатто Сосониёнро ба пардохти хироҷ водор карданд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Государство эфталитов существовало в Средней Азии в",
+   "options": [
+    "II–I вв. до н. э.",
+    "IX–X вв.",
+    "V–VI вв.",
+    "XII–XIII вв."
+   ],
+   "answer": 2,
+   "explanation": "В V–VI веках эфталиты создали большое государство и даже заставили Сасанидов платить дань.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Охирин подшоҳи Сосониён, ки дар замони истилои араб ҳукмронӣ дошт:",
+   "options": [
+    "Ардашер",
+    "Яздигурди III",
+    "Хусрави Анӯшервон",
+    "Шопури I"
+   ],
+   "answer": 1,
+   "explanation": "Яздигурди III соли 651 дар Марв кушта шуд — давлати Сосониён аз байн рафт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "hist.sasanids",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Последний сасанидский шах, правивший во время арабского завоевания, —",
+   "options": [
+    "Ардашир",
+    "Йездигерд III",
+    "Хосров Ануширван",
+    "Шапур I"
+   ],
+   "answer": 1,
+   "explanation": "Йездигерд III погиб в Мерве в 651 году — государство Сасанидов пало.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · hist.sasanids · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

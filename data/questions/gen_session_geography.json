@@ -1,0 +1,2324 @@
+{
+ "questions": [
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "НБО-и Норак дар кадом дарё сохта шудааст?",
+   "options": [
+    "Вахш",
+    "Панҷ",
+    "Зарафшон",
+    "Сир"
+   ],
+   "answer": 0,
+   "explanation": "НБО-и Норак ва НБО-и Роғун дар дарёи Вахш ҷойгиранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Нурекская ГЭС построена на реке",
+   "options": [
+    "Вахш",
+    "Пяндж",
+    "Зеравшан",
+    "Сырдарья"
+   ],
+   "answer": 0,
+   "explanation": "Нурекская и Рогунская ГЭС расположены на реке Вахш.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Корхонаи алюминийи Тоҷикистон (ТАЛКО) дар кадом шаҳр ҷойгир аст?",
+   "options": [
+    "Хуҷанд",
+    "Кӯлоб",
+    "Турсунзода",
+    "Бохтар"
+   ],
+   "answer": 2,
+   "explanation": "ТАЛКО — яке аз калонтарин корхонаҳои алюминий дар Осиёи Марказӣ — дар шаҳри Турсунзода аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Таджикский алюминиевый завод (ТАЛКО) находится в городе",
+   "options": [
+    "Худжанд",
+    "Куляб",
+    "Турсунзаде",
+    "Бохтар"
+   ],
+   "answer": 2,
+   "explanation": "ТАЛКО — один из крупнейших алюминиевых заводов Центральной Азии — находится в Турсунзаде.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Зироати асосии техникии Тоҷикистон кадом аст?",
+   "options": [
+    "лаблабуи қанд",
+    "пахта",
+    "зағир",
+    "тамоку"
+   ],
+   "answer": 1,
+   "explanation": "Пахта (хлопок) — зироати асосии техникӣ; бештар дар водиҳои Хатлон ва Суғд кишт мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Главная техническая культура Таджикистана —",
+   "options": [
+    "сахарная свёкла",
+    "хлопчатник",
+    "лён",
+    "табак"
+   ],
+   "answer": 1,
+   "explanation": "Хлопчатник — главная техническая культура; его выращивают в долинах Хатлона и Согда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Аҳолии Тоҷикистон тақрибан чанд нафар аст?",
+   "options": [
+    "3 млн",
+    "6 млн",
+    "10 млн",
+    "25 млн"
+   ],
+   "answer": 2,
+   "explanation": "Аҳолии Тоҷикистон аз 10 миллион нафар гузаштааст ва зуд меафзояд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Население Таджикистана составляет примерно",
+   "options": [
+    "3 млн",
+    "6 млн",
+    "10 млн",
+    "25 млн"
+   ],
+   "answer": 2,
+   "explanation": "Население Таджикистана превысило 10 миллионов человек и быстро растёт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Сераҳолитарин вилояти Тоҷикистон кадом аст?",
+   "options": [
+    "вилояти Хатлон",
+    "вилояти Суғд",
+    "ВМКБ",
+    "ноҳияҳои тобеи ҷумҳурӣ"
+   ],
+   "answer": 0,
+   "explanation": "Дар вилояти Хатлон зиёда аз сеяки аҳолии кишвар зиндагӣ мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самая населённая область Таджикистана —",
+   "options": [
+    "Хатлонская",
+    "Согдийская",
+    "ГБАО",
+    "районы республиканского подчинения"
+   ],
+   "answer": 0,
+   "explanation": "В Хатлонской области живёт более трети населения страны.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Шаҳри дуюми калонтарини Тоҷикистон кадом аст?",
+   "options": [
+    "Кӯлоб",
+    "Хуҷанд",
+    "Бохтар",
+    "Истаравшан"
+   ],
+   "answer": 1,
+   "explanation": "Хуҷанд — маркази вилояти Суғд ва дуюмин шаҳри калони кишвар пас аз Душанбе.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Второй по величине город Таджикистана —",
+   "options": [
+    "Куляб",
+    "Худжанд",
+    "Бохтар",
+    "Истаравшан"
+   ],
+   "answer": 1,
+   "explanation": "Худжанд — центр Согдийской области и второй город страны после Душанбе.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Пули миллии Тоҷикистон чӣ ном дорад?",
+   "options": [
+    "рубл",
+    "сом",
+    "манат",
+    "сомонӣ"
+   ],
+   "answer": 3,
+   "explanation": "Пули миллӣ — сомонӣ (аз соли 2000), ба номи Исмоили Сомонӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Национальная валюта Таджикистана —",
+   "options": [
+    "рубль",
+    "сом",
+    "манат",
+    "сомони"
+   ],
+   "answer": 3,
+   "explanation": "Национальная валюта — сомони (с 2000 года), названа в честь Исмаила Сомони.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Қисми асосии нерӯи барқи Тоҷикистон дар кадом навъи нерӯгоҳҳо истеҳсол мешавад?",
+   "options": [
+    "нерӯгоҳҳои барқи обӣ",
+    "нерӯгоҳҳои атомӣ",
+    "нерӯгоҳҳои гармӣ дар ангишт",
+    "нерӯгоҳҳои шамолӣ"
+   ],
+   "answer": 0,
+   "explanation": "Беш аз 90 % барқ дар НБО-ҳо истеҳсол мешавад — дарёҳои кӯҳии сероб барои ин мувофиқанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основную часть электроэнергии Таджикистана производят",
+   "options": [
+    "гидроэлектростанции",
+    "атомные станции",
+    "угольные ТЭС",
+    "ветровые станции"
+   ],
+   "answer": 0,
+   "explanation": "Более 90 % электроэнергии дают ГЭС — многоводные горные реки для этого идеальны.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Аз ҷиҳати масоҳат калонтарин воҳиди маъмурии Тоҷикистон кадом аст?",
+   "options": [
+    "вилояти Хатлон",
+    "вилояти Суғд",
+    "ВМКБ",
+    "ноҳияҳои тобеи ҷумҳурӣ"
+   ],
+   "answer": 2,
+   "explanation": "ВМКБ (Помир) қариб нисфи қаламрави кишварро ишғол мекунад, вале аҳолиаш кам аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самая большая по площади административная единица Таджикистана —",
+   "options": [
+    "Хатлонская область",
+    "Согдийская область",
+    "ГБАО",
+    "районы республиканского подчинения"
+   ],
+   "answer": 2,
+   "explanation": "ГБАО (Памир) занимает почти половину территории страны, но населена мало.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Нақби «Истиқлол» (Анзоб) Душанберо бо кадом минтақа мепайвандад?",
+   "options": [
+    "вилояти Хатлон",
+    "вилояти Суғд",
+    "ВМКБ",
+    "Ӯзбекистон"
+   ],
+   "answer": 1,
+   "explanation": "Нақби «Истиқлол» дар роҳи Душанбе – Хуҷанд аз қаторкӯҳи Ҳисор мегузарад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Тоннель «Истиклол» (Анзоб) связывает Душанбе с",
+   "options": [
+    "Хатлонской областью",
+    "Согдийской областью",
+    "ГБАО",
+    "Узбекистаном"
+   ],
+   "answer": 1,
+   "explanation": "Тоннель «Истиклол» проходит под Гиссарским хребтом на дороге Душанбе – Худжанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Корхонаи муштараки «Зарафшон» кадом сарвати зеризаминиро истихроҷ мекунад?",
+   "options": [
+    "тилло",
+    "ангишт",
+    "нафт",
+    "намак"
+   ],
+   "answer": 0,
+   "explanation": "«Зарафшон» дар ноҳияи Панҷакент тилло истихроҷ мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Совместное предприятие «Зарафшон» добывает",
+   "options": [
+    "золото",
+    "уголь",
+    "нефть",
+    "соль"
+   ],
+   "answer": 0,
+   "explanation": "«Зарафшон» добывает золото в Пенджикентском районе.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кони Конимансури Калон яке аз конҳои калонтарини ҷаҳон аз ҷиҳати захираи кадом металл аст?",
+   "options": [
+    "мис",
+    "оҳан",
+    "алюминий",
+    "нуқра"
+   ],
+   "answer": 3,
+   "explanation": "Конимансури Калон дар вилояти Суғд яке аз калонтарин конҳои нуқра дар ҷаҳон аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Месторождение Большой Канимансур — одно из крупнейших в мире по запасам",
+   "options": [
+    "меди",
+    "железа",
+    "алюминия",
+    "серебра"
+   ],
+   "answer": 3,
+   "explanation": "Большой Канимансур в Согдийской области — одно из крупнейших месторождений серебра в мире.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Забони давлатии Ҷумҳурии Тоҷикистон кадом аст?",
+   "options": [
+    "русӣ",
+    "тоҷикӣ",
+    "форсӣ",
+    "ӯзбекӣ"
+   ],
+   "answer": 1,
+   "explanation": "Тибқи Конститутсия забони давлатӣ забони тоҷикӣ аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Государственный язык Республики Таджикистан —",
+   "options": [
+    "русский",
+    "таджикский",
+    "персидский",
+    "узбекский"
+   ],
+   "answer": 1,
+   "explanation": "По Конституции государственный язык — таджикский.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадоме аз инҳо минтақаи озоди иқтисодии Тоҷикистон аст?",
+   "options": [
+    "«Бадахшон»",
+    "«Ҳисор»",
+    "«Суғд»",
+    "«Вахш»"
+   ],
+   "answer": 2,
+   "explanation": "Дар Тоҷикистон МОИ «Суғд», «Панҷ», «Данғара», «Ишкошим» ва дигарон амал мекунанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая из названных — свободная экономическая зона Таджикистана?",
+   "options": [
+    "«Бадахшан»",
+    "«Гиссар»",
+    "«Согд»",
+    "«Вахш»"
+   ],
+   "answer": 2,
+   "explanation": "В Таджикистане действуют СЭЗ «Согд», «Пяндж», «Дангара», «Ишкашим» и другие.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ноҳияи Исфара пеш аз ҳама бо кадом маҳсулоти кишоварзӣ машҳур аст?",
+   "options": [
+    "зардолу (қайсӣ)",
+    "пахта",
+    "гандум",
+    "картошка"
+   ],
+   "answer": 0,
+   "explanation": "Исфара маркази боғдорӣ аст; зардолу ва қайсии он ба хориҷа содир мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Исфаринский район прежде всего известен",
+   "options": [
+    "абрикосами (курагой)",
+    "хлопком",
+    "пшеницей",
+    "картофелем"
+   ],
+   "answer": 0,
+   "explanation": "Исфара — центр садоводства; её абрикосы и курага экспортируются.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар Помири Шарқӣ асосан кадом ҳайвонро парвариш мекунанд?",
+   "options": [
+    "шутур",
+    "хук",
+    "гов-мешҳои ҷанубӣ",
+    "хашгов (як)"
+   ],
+   "answer": 3,
+   "explanation": "Хашгов (як) ба сардӣ ва ҳавои тунуки баландкӯҳ мутобиқ аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "На Восточном Памире в основном разводят",
+   "options": [
+    "верблюдов",
+    "свиней",
+    "буйволов",
+    "яков"
+   ],
+   "answer": 3,
+   "explanation": "Як приспособлен к холоду и разрежённому воздуху высокогорья.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "НБО-и Роғун дар кадом дарё сохта мешавад?",
+   "options": [
+    "Панҷ",
+    "Вахш",
+    "Кофарниҳон",
+    "Зарафшон"
+   ],
+   "answer": 1,
+   "explanation": "Роғун дар болооби Вахш, болотар аз Норак ҷойгир аст; сарбанди он яке аз баландтаринҳо дар ҷаҳон аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Рогунская ГЭС строится на реке",
+   "options": [
+    "Пяндж",
+    "Вахш",
+    "Кафирниган",
+    "Зеравшан"
+   ],
+   "answer": 1,
+   "explanation": "Рогун — в верховьях Вахша, выше Нурека; его плотина одна из самых высоких в мире.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Шумораи аҳолии деҳот ва шаҳри Тоҷикистон чӣ гуна аст?",
+   "options": [
+    "аҳолии шаҳр хеле зиёд аст",
+    "баробар аст",
+    "аксарияти аҳолӣ дар деҳот зиндагӣ мекунад",
+    "тамоми аҳолӣ шаҳрӣ аст"
+   ],
+   "answer": 2,
+   "explanation": "Тақрибан аз се ду ҳиссаи аҳолӣ дар деҳот зиндагӣ мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Как распределено население Таджикистана между городом и селом?",
+   "options": [
+    "городское значительно преобладает",
+    "поровну",
+    "большинство живёт в сельской местности",
+    "всё население городское"
+   ],
+   "answer": 2,
+   "explanation": "Около двух третей населения живёт в сельской местности.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #18",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом соҳаи саноат дар Тоҷикистон бо истифодаи нерӯи арзони барқи обӣ инкишоф ёфтааст?",
+   "options": [
+    "металлургияи ранга (алюминий)",
+    "мошинсозии автомобил",
+    "саноати нафт",
+    "киштисозӣ"
+   ],
+   "answer": 0,
+   "explanation": "Истеҳсоли алюминий барқи бисёр талаб мекунад, бинобар ин дар наздикии НБО-ҳо ҷойгир шудааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая отрасль развилась в Таджикистане благодаря дешёвой гидроэнергии?",
+   "options": [
+    "цветная металлургия (алюминий)",
+    "автомобилестроение",
+    "нефтяная промышленность",
+    "судостроение"
+   ],
+   "answer": 0,
+   "explanation": "Производство алюминия требует много электроэнергии, поэтому его размещают рядом с ГЭС.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #19",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тоҷикистон бо кадом давлат сарҳади умумӣ надорад?",
+   "options": [
+    "Афғонистон",
+    "Чин",
+    "Қирғизистон",
+    "Қазоқистон"
+   ],
+   "answer": 3,
+   "explanation": "Ҳамсояҳои Тоҷикистон: Ӯзбекистон, Қирғизистон, Чин ва Афғонистон; Қазоқистон ҳамсоя нест.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · tg #20",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.tj_economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "С каким государством Таджикистан не граничит?",
+   "options": [
+    "Афганистан",
+    "Китай",
+    "Киргизия",
+    "Казахстан"
+   ],
+   "answer": 3,
+   "explanation": "Соседи Таджикистана: Узбекистан, Киргизия, Китай и Афганистан; с Казахстаном границы нет.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.tj_economy · ru #20",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Замин дар атрофи меҳвари худ дар чӣ қадар вақт як маротиба пурра давр мезанад?",
+   "options": [
+    "12 соат",
+    "24 соат",
+    "7 рӯз",
+    "365 рӯз"
+   ],
+   "answer": 1,
+   "explanation": "Як гардиши пурра дар атрофи меҳвар — шабонарӯз (тақрибан 24 соат).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "За какое время Земля совершает один оборот вокруг своей оси?",
+   "options": [
+    "12 часов",
+    "24 часа",
+    "7 суток",
+    "365 суток"
+   ],
+   "answer": 1,
+   "explanation": "Один оборот вокруг оси — сутки (около 24 часов).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Замин дар атрофи Офтоб дар чӣ қадар вақт як давр мезанад?",
+   "options": [
+    "24 соат",
+    "30 рӯз",
+    "180 рӯз",
+    "тақрибан 365 рӯз"
+   ],
+   "answer": 3,
+   "explanation": "Як давр дар атрофи Офтоб — сол (365 рӯзу 6 соат); ҳар 4 сол як рӯз илова мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "За какое время Земля делает один оборот вокруг Солнца?",
+   "options": [
+    "24 часа",
+    "30 суток",
+    "180 суток",
+    "около 365 суток"
+   ],
+   "answer": 3,
+   "explanation": "Один оборот вокруг Солнца — год (365 суток 6 часов); раз в 4 года добавляют день.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Радиуси миёнаи Замин тақрибан чанд километр аст?",
+   "options": [
+    "3 470",
+    "6 371",
+    "12 742",
+    "40 000"
+   ],
+   "answer": 1,
+   "explanation": "Радиуси миёна ~6 371 км; 12 742 км — диаметр, 40 000 км — дарозии экватор.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Средний радиус Земли примерно равен, км",
+   "options": [
+    "3 470",
+    "6 371",
+    "12 742",
+    "40 000"
+   ],
+   "answer": 1,
+   "explanation": "Средний радиус ~6 371 км; 12 742 км — диаметр, 40 000 км — длина экватора.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дарозии экватори Замин тақрибан чанд километр аст?",
+   "options": [
+    "6 371",
+    "12 742",
+    "20 000",
+    "40 000"
+   ],
+   "answer": 3,
+   "explanation": "Дарозии экватор ≈ 40 075 км (2πR).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Длина экватора Земли примерно равна, км",
+   "options": [
+    "6 371",
+    "12 742",
+    "20 000",
+    "40 000"
+   ],
+   "answer": 3,
+   "explanation": "Длина экватора ≈ 40 075 км (2πR).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Фаслҳои сол дар Замин аз чӣ ба вуҷуд меоянд?",
+   "options": [
+    "аз моил будани меҳвари Замин ва гардиши он дар атрофи Офтоб",
+    "аз наздик ва дур шудани Моҳ",
+    "аз гардиши Замин дар атрофи меҳвараш",
+    "аз шамолҳо"
+   ],
+   "answer": 0,
+   "explanation": "Меҳвар моил аст, бинобар ин дар давоми сол нимкураҳо гоҳ бештар, гоҳ камтар нури Офтоб мегиранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Смена времён года на Земле вызвана",
+   "options": [
+    "наклоном земной оси и обращением Земли вокруг Солнца",
+    "приближением и удалением Луны",
+    "вращением Земли вокруг оси",
+    "ветрами"
+   ],
+   "answer": 0,
+   "explanation": "Ось наклонена, поэтому в течение года полушария получают то больше, то меньше солнечного света.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Рӯзҳои баробаршавии шабу рӯз кадоманд?",
+   "options": [
+    "22 июн ва 22 декабр",
+    "1 январ ва 1 июл",
+    "21 март ва 23 сентябр",
+    "8 март ва 9 май"
+   ],
+   "answer": 2,
+   "explanation": "Дар ин рӯзҳо Офтоб дар болои экватор аст ва дар тамоми Замин шабу рӯз баробаранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Дни равноденствия —",
+   "options": [
+    "22 июня и 22 декабря",
+    "1 января и 1 июля",
+    "21 марта и 23 сентября",
+    "8 марта и 9 мая"
+   ],
+   "answer": 2,
+   "explanation": "В эти дни Солнце в зените над экватором, и на всей Земле день равен ночи.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дарозтарин рӯз дар нимкураи шимолӣ кай аст?",
+   "options": [
+    "22 июн",
+    "22 декабр",
+    "21 март",
+    "1 сентябр"
+   ],
+   "answer": 0,
+   "explanation": "22 июн — рӯзи офтобгардиши тобистона: Офтоб дар болои тропики шимолӣ аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самый длинный день в Северном полушарии —",
+   "options": [
+    "22 июня",
+    "22 декабря",
+    "21 марта",
+    "1 сентября"
+   ],
+   "answer": 0,
+   "explanation": "22 июня — летнее солнцестояние: Солнце в зените над Северным тропиком.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Замин ба чанд минтақаи вақт тақсим шудааст?",
+   "options": [
+    "12",
+    "24",
+    "36",
+    "360"
+   ],
+   "answer": 1,
+   "explanation": "360° : 24 соат = 15° — ҳар минтақаи вақт 15° тӯли ҷуғрофиро дар бар мегирад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "На сколько часовых поясов разделена Земля?",
+   "options": [
+    "12",
+    "24",
+    "36",
+    "360"
+   ],
+   "answer": 1,
+   "explanation": "360° : 24 часа = 15° — каждый пояс охватывает 15° долготы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Замин аз Офтоб чандумин сайёра аст?",
+   "options": [
+    "якум",
+    "дуюм",
+    "сеюм",
+    "чорум"
+   ],
+   "answer": 2,
+   "explanation": "Тартиб: Уторид, Зӯҳра, Замин, Миррих…",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая по счёту от Солнца планета Земля?",
+   "options": [
+    "первая",
+    "вторая",
+    "третья",
+    "четвёртая"
+   ],
+   "answer": 2,
+   "explanation": "Порядок: Меркурий, Венера, Земля, Марс…",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Мадду ҷазри уқёнус асосан аз чӣ пайдо мешавад?",
+   "options": [
+    "аз шамолҳо",
+    "аз заминҷунбӣ",
+    "аз гардиши Замин дар атрофи Офтоб",
+    "аз ҷозибаи Моҳ"
+   ],
+   "answer": 3,
+   "explanation": "Моҳ обро ба тарафи худ мекашад; бинобар ин сатҳи об дар соҳил рӯзе ду маротиба баланд мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Приливы и отливы в океане вызывает в основном",
+   "options": [
+    "ветер",
+    "землетрясения",
+    "обращение Земли вокруг Солнца",
+    "притяжение Луны"
+   ],
+   "answer": 3,
+   "explanation": "Луна притягивает воду, поэтому уровень у берега поднимается дважды в сутки.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом хат Заминро ба нимкураҳои шимолӣ ва ҷанубӣ ҷудо мекунад?",
+   "options": [
+    "экватор",
+    "меридиани ибтидоӣ",
+    "тропики шимолӣ",
+    "доираи қутбӣ"
+   ],
+   "answer": 0,
+   "explanation": "Экватор — арзи 0°; аз шимол — нимкураи шимолӣ, аз ҷануб — ҷанубӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какая линия делит Землю на Северное и Южное полушария?",
+   "options": [
+    "экватор",
+    "нулевой меридиан",
+    "Северный тропик",
+    "полярный круг"
+   ],
+   "answer": 0,
+   "explanation": "Экватор — широта 0°; севернее — Северное полушарие, южнее — Южное.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар қутби шимолӣ шаби қутбӣ чанд вақт давом мекунад?",
+   "options": [
+    "1 шабонарӯз",
+    "тақрибан ним сол",
+    "1 моҳ",
+    "ҳеҷ гоҳ намешавад"
+   ],
+   "answer": 1,
+   "explanation": "Дар қутб Офтоб тақрибан шаш моҳ намебарояд (шаби қутбӣ) ва шаш моҳ ғуруб намекунад (рӯзи қутбӣ).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.earth",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Сколько длится полярная ночь на Северном полюсе?",
+   "options": [
+    "одни сутки",
+    "около полугода",
+    "один месяц",
+    "её не бывает"
+   ],
+   "answer": 1,
+   "explanation": "На полюсе Солнце около полугода не восходит (полярная ночь) и полгода не заходит (полярный день).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.earth · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Барои тундра кадом наботот хос аст?",
+   "options": [
+    "ҷангалҳои сӯзанбарг",
+    "алафҳои баланд",
+    "мох, гулсанг ва дарахтони паст",
+    "ҷангалҳои тропикӣ"
+   ],
+   "answer": 2,
+   "explanation": "Дар тундра тобистон кӯтоҳу хунук аст, бинобар ин танҳо растаниҳои паст: мох, гулсанг, тӯсҳои пакана мерӯянд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Для тундры характерны",
+   "options": [
+    "хвойные леса",
+    "высокие травы",
+    "мхи, лишайники и низкорослые кустарники",
+    "тропические леса"
+   ],
+   "answer": 2,
+   "explanation": "Лето в тундре короткое и холодное, поэтому растут только низкие растения: мхи, лишайники, карликовые берёзы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар тайга кадом дарахтон бартарӣ доранд?",
+   "options": [
+    "сӯзанбаргҳо (арча, санавбар, кочбор)",
+    "паҳнбаргҳо (булут, заранг)",
+    "нахлҳо",
+    "дарахтони меваи ситрусӣ"
+   ],
+   "answer": 0,
+   "explanation": "Тайга — минтақаи ҷангалҳои сӯзанбарг, ки ба зимистони дарози сард тобоваранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "В тайге преобладают",
+   "options": [
+    "хвойные деревья (ель, сосна, лиственница)",
+    "широколиственные (дуб, клён)",
+    "пальмы",
+    "цитрусовые"
+   ],
+   "answer": 0,
+   "explanation": "Тайга — зона хвойных лесов, выносливых к долгой холодной зиме.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Саванна бештар дар кадом қитъа паҳн шудааст?",
+   "options": [
+    "Аврупо",
+    "Африка",
+    "Антарктида",
+    "Австралияи ҷанубӣ"
+   ],
+   "answer": 1,
+   "explanation": "Саваннаҳо — алафзорҳо бо дарахтони алоҳида — дар Африка қисми калонро ишғол мекунанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Саванны больше всего распространены в",
+   "options": [
+    "Европе",
+    "Африке",
+    "Антарктиде",
+    "на юге Австралии"
+   ],
+   "answer": 1,
+   "explanation": "Саванны — травянистые равнины с редкими деревьями — занимают большую часть Африки.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳосилхезтарин хок кадом аст ва дар кадом минтақа ҳосил мешавад?",
+   "options": [
+    "подзол — тайга",
+    "хоки тундра — тундра",
+    "регзор — биёбон",
+    "хоки сиёҳ (чернозём) — дашт"
+   ],
+   "answer": 3,
+   "explanation": "Дар дашт алафҳо бисёр гумус ҷамъ мекунанд — хоки сиёҳ ҳосил мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самая плодородная почва и зона её образования —",
+   "options": [
+    "подзол — тайга",
+    "тундровая почва — тундра",
+    "песок — пустыня",
+    "чернозём — степь"
+   ],
+   "answer": 3,
+   "explanation": "В степи травы накапливают много перегноя — образуется чернозём.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калонтарин массиви ҷангалҳои тропикии намнок дар куҷо ҷойгир аст?",
+   "options": [
+    "ҳавзаи дарёи Амазонка",
+    "Сахара",
+    "Сибир",
+    "Австралияи марказӣ"
+   ],
+   "answer": 0,
+   "explanation": "Ҷангалҳои Амазонкаро «шуши сайёра» меноманд — онҳо бисёр оксиген медиҳанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Крупнейший массив влажных тропических лесов находится",
+   "options": [
+    "в бассейне Амазонки",
+    "в Сахаре",
+    "в Сибири",
+    "в центре Австралии"
+   ],
+   "answer": 0,
+   "explanation": "Леса Амазонии называют «лёгкими планеты» — они дают много кислорода.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тағйирёбии минтақаҳои табиӣ дар кӯҳҳо аз поён ба боло чӣ ном дорад?",
+   "options": [
+    "минтақабандии арзӣ",
+    "мусоҳибаи иқлимӣ",
+    "минтақабандии баландӣ",
+    "эрозия"
+   ],
+   "answer": 2,
+   "explanation": "Ҳар қадар баландтар, ҳамон қадар хунуктар — бинобар ин минтақаҳо қабат-қабат иваз мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Смена природных зон в горах снизу вверх называется",
+   "options": [
+    "широтной зональностью",
+    "климатическим поясом",
+    "высотной поясностью",
+    "эрозией"
+   ],
+   "answer": 2,
+   "explanation": "Чем выше, тем холоднее — поэтому зоны сменяют друг друга поясами.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Тағйирёбии минтақаҳои табиӣ аз экватор ба қутбҳо чӣ ном дорад?",
+   "options": [
+    "минтақабандии баландӣ",
+    "минтақабандии арзӣ",
+    "мусоҳибаи уқёнусӣ",
+    "азонализм"
+   ],
+   "answer": 1,
+   "explanation": "Аз экватор ба қутбҳо гармӣ кам мешавад, бинобар ин минтақаҳо бо арзи ҷуғрофӣ иваз мешаванд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Смена природных зон от экватора к полюсам называется",
+   "options": [
+    "высотной поясностью",
+    "широтной зональностью",
+    "океаничностью",
+    "азональностью"
+   ],
+   "answer": 1,
+   "explanation": "От экватора к полюсам тепла становится меньше, поэтому зоны сменяются по широте.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Хирси сафед дар кадом минтақаи табиӣ зиндагӣ мекунад?",
+   "options": [
+    "тайга",
+    "дашт",
+    "биёбони тропикӣ",
+    "биёбони арктикӣ"
+   ],
+   "answer": 3,
+   "explanation": "Хирси сафед дар яху барфҳои Арктика зиндагӣ карда, тюленҳоро шикор мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Белый медведь обитает в зоне",
+   "options": [
+    "тайги",
+    "степи",
+    "тропической пустыни",
+    "арктической пустыни"
+   ],
+   "answer": 3,
+   "explanation": "Белый медведь живёт среди льдов Арктики и охотится на тюленей.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом растанӣ ба биёбон хос аст?",
+   "options": [
+    "саксавул",
+    "арча",
+    "бамбук",
+    "қаин"
+   ],
+   "answer": 0,
+   "explanation": "Саксавул решаҳои хеле дароз дорад ва об аз чуқурӣ мегирад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какое растение характерно для пустыни?",
+   "options": [
+    "саксаул",
+    "ель",
+    "бамбук",
+    "берёза"
+   ],
+   "answer": 0,
+   "explanation": "У саксаула очень длинные корни, он достаёт воду с глубины.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Барои дашт кадом наботот хос аст?",
+   "options": [
+    "ҷангалҳои сӯзанбарг",
+    "алафҳо (ковил, бетага)",
+    "мох ва гулсанг",
+    "ҷангалҳои тропикӣ"
+   ],
+   "answer": 1,
+   "explanation": "Дар дашт барои дарахтон боришот кам аст, бинобар ин алафҳо бартарӣ доранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Для степи характерна растительность",
+   "options": [
+    "хвойные леса",
+    "травы (ковыль, типчак)",
+    "мхи и лишайники",
+    "тропические леса"
+   ],
+   "answer": 1,
+   "explanation": "В степи для деревьев мало осадков, поэтому преобладают травы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом ҳайвон ба саванна хос аст?",
+   "options": [
+    "хирси қутбӣ",
+    "пингвин",
+    "заррофа",
+    "самур"
+   ],
+   "answer": 2,
+   "explanation": "Заррофа бо гардани дароз барги дарахтони акацияи саваннаро мехӯрад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Какое животное характерно для саванны?",
+   "options": [
+    "белый медведь",
+    "пингвин",
+    "жираф",
+    "соболь"
+   ],
+   "answer": 2,
+   "explanation": "Жираф длинной шеей достаёт листья акаций саванны.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Гумус (чиринд) чист?",
+   "options": [
+    "қабати сангии хок",
+    "оби зеризаминӣ",
+    "намаки хок",
+    "қисми органикии хок аз боқимондаҳои растанию ҳайвонот"
+   ],
+   "answer": 3,
+   "explanation": "Гумус аз пӯсидани боқимондаҳо ҳосил шуда, хокро ҳосилхез мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Гумус (перегной) — это",
+   "options": [
+    "каменистый слой почвы",
+    "грунтовые воды",
+    "почвенная соль",
+    "органическая часть почвы из остатков растений и животных"
+   ],
+   "answer": 3,
+   "explanation": "Гумус образуется при разложении остатков и делает почву плодородной.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Асосгузори илми хокшиносӣ кист?",
+   "options": [
+    "В. В. Докучаев",
+    "В. И. Вернадский",
+    "Ч. Дарвин",
+    "М. В. Ломоносов"
+   ],
+   "answer": 0,
+   "explanation": "В. В. Докучаев хокро ҳамчун ҷисми махсуси табиӣ омӯхт ва минтақабандии хокҳоро кашф кард.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Основатель почвоведения —",
+   "options": [
+    "В. В. Докучаев",
+    "В. И. Вернадский",
+    "Ч. Дарвин",
+    "М. В. Ломоносов"
+   ],
+   "answer": 0,
+   "explanation": "В. В. Докучаев изучил почву как особое природное тело и открыл зональность почв.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #13",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Биосфера кадом қабатҳои Заминро дар бар мегирад?",
+   "options": [
+    "танҳо литосфераро",
+    "қисми поёнии атмосфера, тамоми гидросфера ва қисми болоии литосфера",
+    "танҳо уқёнусҳоро",
+    "мантия ва ядроро"
+   ],
+   "answer": 1,
+   "explanation": "Биосфера — ҳама ҷое, ки ҳаёт ҳаст: ҳаво, об ва қабати болоии хоку сангҳо.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Биосфера включает",
+   "options": [
+    "только литосферу",
+    "нижнюю часть атмосферы, всю гидросферу и верхнюю часть литосферы",
+    "только океаны",
+    "мантию и ядро"
+   ],
+   "answer": 1,
+   "explanation": "Биосфера — везде, где есть жизнь: воздух, вода и верхний слой почв и пород.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #14",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар минтақаи субтропикии миёназаминӣ иқлим чӣ гуна аст?",
+   "options": [
+    "тобистони хунук ва зимистони барфӣ",
+    "дар тамоми сол боронӣ",
+    "тобистони гарму хушк ва зимистони мулоими намнок",
+    "дар тамоми сол хушк ва хунук"
+   ],
+   "answer": 2,
+   "explanation": "Дар иқлими миёназаминӣ боронҳо асосан дар зимистон меборанд, тобистон гарму хушк аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Климат средиземноморских субтропиков —",
+   "options": [
+    "холодное лето и снежная зима",
+    "дождливо круглый год",
+    "жаркое сухое лето и мягкая влажная зима",
+    "сухо и холодно круглый год"
+   ],
+   "answer": 2,
+   "explanation": "В средиземноморском климате дожди идут в основном зимой, а лето жаркое и сухое.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #15",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ях-заминҳои бисёрсола (мерзлотаи абадӣ) бештар дар кадом минтақа паҳн шудаанд?",
+   "options": [
+    "саванна",
+    "субтропикҳо",
+    "дашт",
+    "тундра ва тайгаи шимолӣ"
+   ],
+   "answer": 3,
+   "explanation": "Дар шимол зимистони сард хокро солҳои дароз ях карда нигоҳ медорад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Многолетняя (вечная) мерзлота больше всего распространена в",
+   "options": [
+    "саванне",
+    "субтропиках",
+    "степи",
+    "тундре и северной тайге"
+   ],
+   "answer": 3,
+   "explanation": "На севере суровые зимы держат почву замёрзшей многие годы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #16",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калонтарин биёбони гарми ҷаҳон кадом аст?",
+   "options": [
+    "Сахара",
+    "Гобӣ",
+    "Қарақум",
+    "Атакама"
+   ],
+   "answer": 0,
+   "explanation": "Сахара дар шимоли Африка тақрибан 9 млн км² масоҳат дорад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · tg #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.biosphere",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Крупнейшая жаркая пустыня мира —",
+   "options": [
+    "Сахара",
+    "Гоби",
+    "Каракумы",
+    "Атакама"
+   ],
+   "answer": 0,
+   "explanation": "Сахара на севере Африки занимает около 9 млн км².",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.biosphere · ru #17",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "ОПЕК кадом созмон аст?",
+   "options": [
+    "Созмони кишварҳои содиркунандаи нафт",
+    "Иттиҳоди Аврупо",
+    "Созмони Ҳамкории Шанхай",
+    "Бонки ҷаҳонӣ"
+   ],
+   "answer": 0,
+   "explanation": "ОПЕК кишварҳоеро муттаҳид мекунад, ки нафтро ба бозори ҷаҳонӣ мефурӯшанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "ОПЕК — это",
+   "options": [
+    "Организация стран — экспортёров нефти",
+    "Европейский союз",
+    "Шанхайская организация сотрудничества",
+    "Всемирный банк"
+   ],
+   "answer": 0,
+   "explanation": "ОПЕК объединяет страны, продающие нефть на мировой рынок.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кишвари дорои калонтарин ММД (маҷмӯи маҳсулоти дохилӣ) дар ҷаҳон:",
+   "options": [
+    "Ҷопон",
+    "ИМА",
+    "Олмон",
+    "Ҳиндустон"
+   ],
+   "answer": 1,
+   "explanation": "Иқтисоди ИМА аз рӯи ММД-и номиналӣ калонтарин дар ҷаҳон аст, баъд Чин.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Страна с крупнейшим в мире ВВП —",
+   "options": [
+    "Япония",
+    "США",
+    "Германия",
+    "Индия"
+   ],
+   "answer": 1,
+   "explanation": "Экономика США — крупнейшая в мире по номинальному ВВП, за ней Китай.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Сераҳолитарин кишвари ҷаҳон (аз соли 2023) кадом аст?",
+   "options": [
+    "Чин",
+    "ИМА",
+    "Ҳиндустон",
+    "Индонезия"
+   ],
+   "answer": 2,
+   "explanation": "Соли 2023 аҳолии Ҳиндустон аз Чин зиёд шуд ва аз 1,4 млрд гузашт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самая населённая страна мира (с 2023 года) —",
+   "options": [
+    "Китай",
+    "США",
+    "Индия",
+    "Индонезия"
+   ],
+   "answer": 2,
+   "explanation": "В 2023 году население Индии превысило население Китая и составило более 1,4 млрд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калонтарин истеҳсолкунандаи қаҳва дар ҷаҳон:",
+   "options": [
+    "Ҳиндустон",
+    "Чин",
+    "Миср",
+    "Бразилия"
+   ],
+   "answer": 3,
+   "explanation": "Бразилия тақрибан сеяки қаҳваи ҷаҳонро истеҳсол мекунад — иқлими гарму намнок мувофиқ аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Крупнейший в мире производитель кофе —",
+   "options": [
+    "Индия",
+    "Китай",
+    "Египет",
+    "Бразилия"
+   ],
+   "answer": 3,
+   "explanation": "Бразилия даёт около трети мирового кофе — тёплый влажный климат подходит идеально.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калонтарин истеҳсолкунандаи шолӣ (биринҷ) дар ҷаҳон:",
+   "options": [
+    "Чин",
+    "Бразилия",
+    "Русия",
+    "Канада"
+   ],
+   "answer": 0,
+   "explanation": "Чин ва Ҳиндустон қисми асосии шолии ҷаҳонро истеҳсол мекунанд; Чин дар ҷои аввал.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Крупнейший производитель риса в мире —",
+   "options": [
+    "Китай",
+    "Бразилия",
+    "Россия",
+    "Канада"
+   ],
+   "answer": 0,
+   "explanation": "Основную часть риса дают Китай и Индия; Китай на первом месте.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Канали Суэц кадом баҳрҳоро мепайвандад?",
+   "options": [
+    "Сиёҳ ва Миёназамин",
+    "Миёназамин ва Сурх",
+    "Сурх ва Араб",
+    "Балтика ва Шимол"
+   ],
+   "answer": 1,
+   "explanation": "Канали Суэц дар Миср роҳи баҳрии Аврупо ба Осиёро хеле кӯтоҳ мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Суэцкий канал соединяет",
+   "options": [
+    "Чёрное и Средиземное моря",
+    "Средиземное и Красное моря",
+    "Красное и Аравийское моря",
+    "Балтийское и Северное моря"
+   ],
+   "answer": 1,
+   "explanation": "Суэцкий канал в Египте сильно сокращает морской путь из Европы в Азию.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Канали Панама кадом уқёнусҳоро мепайвандад?",
+   "options": [
+    "Атлантик ва Ҳинд",
+    "Ором ва Ҳинд",
+    "Атлантик ва Ором",
+    "Яхбастаи Шимолӣ ва Атлантик"
+   ],
+   "answer": 2,
+   "explanation": "Канали Панама ду Амрикоро бурида, Атлантик ва Ором (Тинҷ)-ро мепайвандад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Панамский канал соединяет",
+   "options": [
+    "Атлантический и Индийский океаны",
+    "Тихий и Индийский",
+    "Атлантический и Тихий",
+    "Северный Ледовитый и Атлантический"
+   ],
+   "answer": 2,
+   "explanation": "Панамский канал на перешейке между Америками соединяет Атлантический и Тихий океаны.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "«Водии Силикон» — маркази ҷаҳонии технологияҳои баланд — дар кадом кишвар ҷойгир аст?",
+   "options": [
+    "Ҷопон",
+    "Олмон",
+    "Ҳиндустон",
+    "ИМА"
+   ],
+   "answer": 3,
+   "explanation": "«Водии Силикон» дар Калифорния (ИМА) ҷойгир аст; дар он ширкатҳои калони IT ҷойгиранд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "«Силиконовая долина» — мировой центр высоких технологий — находится в",
+   "options": [
+    "Японии",
+    "Германии",
+    "Индии",
+    "США"
+   ],
+   "answer": 3,
+   "explanation": "«Силиконовая долина» — в Калифорнии (США); там расположены крупнейшие IT-компании.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Аз соли 2009 калонтарин истеҳсолкунандаи автомобил дар ҷаҳон кадом кишвар аст?",
+   "options": [
+    "Чин",
+    "ИМА",
+    "Ҷопон",
+    "Олмон"
+   ],
+   "answer": 0,
+   "explanation": "Чин аз соли 2009 аз ҷиҳати шумораи автомобилҳои истеҳсолшуда дар ҷои аввал аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "geo.economy",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Крупнейший производитель автомобилей в мире с 2009 года —",
+   "options": [
+    "Китай",
+    "США",
+    "Япония",
+    "Германия"
+   ],
+   "answer": 0,
+   "explanation": "С 2009 года Китай первый в мире по числу выпускаемых автомобилей.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · geo.economy · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

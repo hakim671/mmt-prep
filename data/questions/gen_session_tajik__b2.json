@@ -1,0 +1,804 @@
+{
+ "questions": [
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Масдари феъли «нависад» кадом аст?",
+   "options": [
+    "навис",
+    "навиштан",
+    "нависанда",
+    "навишта"
+   ],
+   "answer": 1,
+   "explanation": "Масдар бо асоси замони гузашта ва -ан сохта мешавад: навишт + ан = навиштан.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ман китоб хондам» феъл дар кадом замон аст?",
+   "options": [
+    "ҳозира-оянда",
+    "гузаштаи наздик",
+    "гузаштаи дур",
+    "оянда"
+   ],
+   "answer": 1,
+   "explanation": "Асоси гузашта + бандак (хонд + ам) замони гузаштаи наздикро месозад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ман он китобро хонда будам» феъл дар кадом замон аст?",
+   "options": [
+    "гузаштаи наздик",
+    "ҳозира-оянда",
+    "гузаштаи дур",
+    "ҳозираи давомдор"
+   ],
+   "answer": 2,
+   "explanation": "Сифати феълӣ + «буд» + бандак (хонда будам) — замони гузаштаи дур.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ман ҳар рӯз китоб мехонам» феъл дар кадом замон аст?",
+   "options": [
+    "ҳозира-оянда",
+    "гузаштаи наздик",
+    "гузаштаи дур",
+    "оянда (бо «хоҳам»)"
+   ],
+   "answer": 0,
+   "explanation": "Пешванди «ме-» + асоси ҳозира + бандак (ме-хон-ам) — замони ҳозира-оянда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ман ҳоло китоб хонда истодаам» феъл дар кадом замон аст?",
+   "options": [
+    "гузаштаи дур",
+    "гузаштаи наздик",
+    "оянда",
+    "ҳозираи давомдор"
+   ],
+   "answer": 3,
+   "explanation": "Шакли «хонда истодаам» амали ҳозира дар раванди иҷроро нишон медиҳад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Феъли «Нависед!» дар кадом сиға аст?",
+   "options": [
+    "хабарӣ",
+    "амрӣ",
+    "шартӣ",
+    "хоҳишмандӣ"
+   ],
+   "answer": 1,
+   "explanation": "Сиғаи амрӣ фармон ё хоҳишро ифода мекунад: Нависед! Бихон!",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Агар ту биёӣ, мо меравем» феъли «биёӣ» дар кадом сиға аст?",
+   "options": [
+    "хабарӣ",
+    "амрӣ",
+    "шартӣ",
+    "эҳтимолӣ"
+   ],
+   "answer": 2,
+   "explanation": "Феъл бо «агар» шарти иҷрои амали дигарро ифода мекунад — сиғаи шартӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом феъл таркибӣ аст?",
+   "options": [
+    "рафтан",
+    "кор кардан",
+    "гуфтан",
+    "хондан"
+   ],
+   "answer": 1,
+   "explanation": "Феъли таркибӣ аз ду қисм иборат аст: кор + кардан.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Асоси замони ҳозираи феъли «гуфтан» кадом аст?",
+   "options": [
+    "гуфт",
+    "гӯ",
+    "гуфта",
+    "гӯён"
+   ],
+   "answer": 1,
+   "explanation": "Асоси замони ҳозира — гӯ (мегӯям, бигӯ); асоси гузашта — гуфт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.verb",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Асоси замони гузаштаи феъли «навиштан» кадом аст?",
+   "options": [
+    "навишт",
+    "навис",
+    "навишта",
+    "нависанда"
+   ],
+   "answer": 0,
+   "explanation": "Аз масдар -ан-ро ҷудо мекунем: навиштан → навишт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.verb · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима ҷонишини шахсӣ аст?",
+   "options": [
+    "ин",
+    "ман",
+    "кӣ",
+    "ҳама"
+   ],
+   "answer": 1,
+   "explanation": "Ҷонишинҳои шахсӣ: ман, ту, ӯ (вай), мо, шумо, онҳо (эшон).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима ҷонишини саволӣ аст?",
+   "options": [
+    "ин",
+    "худ",
+    "кӣ",
+    "ҳар"
+   ],
+   "answer": 2,
+   "explanation": "Ҷонишинҳои саволӣ: кӣ? чӣ? кадом? чанд? куҷо?",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷонишинҳои «ин» ва «он» ба кадом гурӯҳ мансубанд?",
+   "options": [
+    "ишоратӣ",
+    "шахсӣ",
+    "саволӣ",
+    "нафйӣ"
+   ],
+   "answer": 0,
+   "explanation": "«Ин» ба наздик, «он» ба дур ишора мекунад — ҷонишинҳои ишоратӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калимаҳои «ҳама», «ҳар», «тамоми» кадом навъи ҷонишинанд?",
+   "options": [
+    "шахсӣ",
+    "саволӣ",
+    "нафйӣ",
+    "муайянӣ"
+   ],
+   "answer": 3,
+   "explanation": "Ҷонишинҳои муайянӣ шахс ё чизро пурра ё ҷудо-ҷудо фаро мегиранд: ҳама, ҳар.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ибораи «ҳеҷ кас» кадом навъи ҷонишин аст?",
+   "options": [
+    "ишоратӣ",
+    "нафйӣ",
+    "шахсӣ",
+    "таъкидӣ"
+   ],
+   "answer": 1,
+   "explanation": "Ҷонишинҳои нафйӣ инкорро ифода мекунанд: ҳеҷ кас, ҳеҷ чиз.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Калимаи «худ» дар ҷумлаи «Ман худам омадам» кадом навъи ҷонишин аст?",
+   "options": [
+    "саволӣ",
+    "ишоратӣ",
+    "таъкидӣ (худӣ)",
+    "нафйӣ"
+   ],
+   "answer": 2,
+   "explanation": "«Худ» шахсро таъкид мекунад — ҷонишини таъкидӣ (худӣ).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷонишини шахсии шахси сеюми ҷамъ кадом аст?",
+   "options": [
+    "онҳо",
+    "мо",
+    "шумо",
+    "ӯ"
+   ],
+   "answer": 0,
+   "explanation": "Шахси I: ман/мо; II: ту/шумо; III: ӯ/онҳо.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.pronoun",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар калимаи «китобам» унсури «-ам» чист?",
+   "options": [
+    "пасванди ҷамъ",
+    "бандаки хабарӣ",
+    "изофа",
+    "бандаки ҷонишинии шахси I танҳо"
+   ],
+   "answer": 3,
+   "explanation": "Бандаки ҷонишинӣ соҳибро нишон медиҳад: китобам = китоби ман.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.pronoun · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом сифат нисбӣ аст?",
+   "options": [
+    "калон",
+    "сурх",
+    "тиллоӣ",
+    "хуб"
+   ],
+   "answer": 2,
+   "explanation": "Сифати нисбӣ аломатро аз рӯи нисбат ба чизи дигар мефаҳмонад: тиллоӣ — аз тилло.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дараҷаи муқоисавии сифат бо кадом пасванд сохта мешавад?",
+   "options": [
+    "-ӣ",
+    "-тар",
+    "-тарин",
+    "-она"
+   ],
+   "answer": 1,
+   "explanation": "-тар: калонтар, хубтар; -тарин — дараҷаи олӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ин баландтарин кӯҳи ҷаҳон аст» сифат дар кадом дараҷа аст?",
+   "options": [
+    "аслӣ",
+    "муқоисавӣ",
+    "олӣ",
+    "нисбӣ"
+   ],
+   "answer": 2,
+   "explanation": "Пасванди -тарин дараҷаи олиро месозад: баландтарин.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом пасванд сифати нисбӣ месозад?",
+   "options": [
+    "-ӣ (кӯҳӣ, тоҷикӣ)",
+    "-тар",
+    "-ҳо",
+    "-он"
+   ],
+   "answer": 0,
+   "explanation": "Пасванди -ӣ аз исм сифати нисбӣ месозад: кӯҳ → кӯҳӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом сифат мураккаб аст?",
+   "options": [
+    "сабз",
+    "калон",
+    "ширин",
+    "хушрӯ"
+   ],
+   "answer": 3,
+   "explanation": "Сифати мураккаб аз ду асос иборат аст: хуш + рӯ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Сифат ба кадом савол ҷавоб медиҳад?",
+   "options": [
+    "кӣ? чӣ?",
+    "чӣ гуна? кадом?",
+    "чӣ кор кард?",
+    "чанд?"
+   ],
+   "answer": 1,
+   "explanation": "Сифат аломати предметро мефаҳмонад: чӣ гуна? кадом?",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом пешванд сифати маънои инкордор месозад?",
+   "options": [
+    "бо-",
+    "ме-",
+    "бе-",
+    "би-"
+   ],
+   "answer": 2,
+   "explanation": "Пешванди бе- набудани аломатро нишон медиҳад: беақл, бемаънӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.adjective",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом сифат аслӣ аст?",
+   "options": [
+    "ширин",
+    "чӯбин",
+    "тиллоӣ",
+    "шаҳрӣ"
+   ],
+   "answer": 0,
+   "explanation": "Сифати аслӣ аломатро бевосита ифода мекунад (ширин, сурх); чӯбин, тиллоӣ, шаҳрӣ — нисбӣ.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.adjective · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷумлаи «Ман медонам, ки ӯ меояд» кадом навъи ҷумла аст?",
+   "options": [
+    "ҷумлаи сода",
+    "ҷумлаи мураккаби тобеъ",
+    "ҷумлаи мураккаби пайваст",
+    "ҷумлаи унвонӣ"
+   ],
+   "answer": 1,
+   "explanation": "Қисми дуюм ба қисми якум тобеъ аст ва бо пайвандаки «ки» пайваст мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷумлаи «Борон борид ва ҳаво салқин шуд» кадом навъ аст?",
+   "options": [
+    "ҷумлаи сода",
+    "ҷумлаи мураккаби тобеъ",
+    "ҷумлаи мураккаби пайваст",
+    "ҷумлаи яктаркиба"
+   ],
+   "answer": 2,
+   "explanation": "Ду ҷумлаи баробарҳуқуқ бо пайвандаки пайвасткунандаи «ва» пайваст шудаанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом пайвандак пайвасткунанда (баробарҳуқуқ) аст?",
+   "options": [
+    "ки",
+    "агар",
+    "вале",
+    "чунки"
+   ],
+   "answer": 2,
+   "explanation": "Пайвандакҳои пайвасткунанда: ва, вале, аммо, балки, ё. «Ки», «агар», «чунки» — тобеъкунанда.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ӯ наомад, чунки бемор буд» ҷумлаи пайрав чӣ навъ аст?",
+   "options": [
+    "пайрави сабаб",
+    "пайрави шарт",
+    "пайрави замон",
+    "пайрави мақсад"
+   ],
+   "answer": 0,
+   "explanation": "«Чунки» сабабро нишон медиҳад: чаро наомад? — чунки бемор буд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Агар борон борад, мо намеравем» ҷумлаи пайрав чӣ навъ аст?",
+   "options": [
+    "пайрави сабаб",
+    "пайрави шарт",
+    "пайрави мақсад",
+    "пайрави хилоф"
+   ],
+   "answer": 1,
+   "explanation": "«Агар» шартро ифода мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Вақте ки офтоб баромад, мо ба роҳ баромадем» ҷумлаи пайрав чӣ навъ аст?",
+   "options": [
+    "пайрави сабаб",
+    "пайрави шарт",
+    "пайрави мақсад",
+    "пайрави замон"
+   ],
+   "answer": 3,
+   "explanation": "«Вақте ки» вақти амалро нишон медиҳад: кай? — пайрави замон.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ман ба мактаб рафтам, то дониш омӯзам» ҷумлаи пайрав чӣ навъ аст?",
+   "options": [
+    "пайрави замон",
+    "пайрави сабаб",
+    "пайрави мақсад",
+    "пайрави шарт"
+   ],
+   "answer": 2,
+   "explanation": "«То» мақсадро нишон медиҳад: барои чӣ рафтам? — то дониш омӯзам.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.syntax_complex",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ҷумлаи «Ҳарчанд ҳаво сард буд, мо ба берун баромадем» ҷумлаи пайрав чӣ навъ аст?",
+   "options": [
+    "пайрави хилоф",
+    "пайрави сабаб",
+    "пайрави замон",
+    "пайрави мақсад"
+   ],
+   "answer": 0,
+   "explanation": "«Ҳарчанд» амалро бар хилофи шароит нишон медиҳад — пайрави хилоф.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.syntax_complex · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.numeral",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима шумораи тартибӣ аст?",
+   "options": [
+    "панҷ",
+    "панҷум",
+    "панҷ-шаш",
+    "аз панҷ як"
+   ],
+   "answer": 1,
+   "explanation": "Шумораи тартибӣ тартибро нишон медиҳад ва бо -ум/-юм сохта мешавад: панҷум.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.numeral · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.numeral",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима шумораи миқдорӣ аст?",
+   "options": [
+    "ҳафт",
+    "ҳафтум",
+    "ҳафтумин",
+    "аз ҳафт ду"
+   ],
+   "answer": 0,
+   "explanation": "Шумораи миқдорӣ ба саволи «чанд?» ҷавоб медиҳад: ҳафт.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.numeral · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.numeral",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом шумора касрӣ аст?",
+   "options": [
+    "се",
+    "сеюм",
+    "се-чор",
+    "аз се як"
+   ],
+   "answer": 3,
+   "explanation": "Шумораи касрӣ қисми бутунро ифода мекунад: аз се як ($\\frac13$).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.numeral · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.numeral",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дар ибораи «се нафар донишҷӯ» калимаи «нафар» чист?",
+   "options": [
+    "исми ҷамъ",
+    "шумораи тартибӣ",
+    "нумератив (калимаи ҳисоб)",
+    "ҷонишин"
+   ],
+   "answer": 2,
+   "explanation": "Нумератив байни шумора ва исм меояд: се нафар одам, ду адад китоб.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.numeral · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.numeral",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Шумораи тартибии «ду» кадом аст?",
+   "options": [
+    "дутоӣ",
+    "дуюм",
+    "дутарин",
+    "ду-се"
+   ],
+   "answer": 1,
+   "explanation": "Пас аз садонок -юм меояд: ду → дуюм, се → сеюм.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.numeral · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "tajik.numeral",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадом калима шумораи тахминӣ аст?",
+   "options": [
+    "панҷ",
+    "панҷум",
+    "панҷ-шаш",
+    "аз панҷ як"
+   ],
+   "answer": 2,
+   "explanation": "Шумораи тахминӣ миқдори аниқро не, тахминиро нишон медиҳад: панҷ-шаш, даҳҳо.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · b2 · tajik.numeral · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}

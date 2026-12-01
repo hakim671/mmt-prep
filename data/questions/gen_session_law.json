@@ -1,0 +1,484 @@
+{
+ "questions": [
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷавобгарӣ барои ҳуқуқвайронкунии маъмурӣ бо кадом санад муқаррар шудааст?",
+   "options": [
+    "Кодекси ҷиноятӣ",
+    "Кодекси ҳуқуқвайронкунии маъмурӣ",
+    "Кодекси меҳнат",
+    "Кодекси оила"
+   ],
+   "answer": 1,
+   "explanation": "Ҳуқуқвайронкуниҳои маъмурӣ ва ҷазоҳо барояшон дар Кодекси ҳуқуқвайронкунии маъмурӣ (КҲМ) муқаррар шудаанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Ответственность за административные правонарушения установлена",
+   "options": [
+    "Уголовным кодексом",
+    "Кодексом об административных правонарушениях",
+    "Трудовым кодексом",
+    "Семейным кодексом"
+   ],
+   "answer": 1,
+   "explanation": "Административные правонарушения и наказания за них установлены в Кодексе об административных правонарушениях (КоАП).",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #1",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҷазои маъмурии аз ҳама бештар истифодашаванда кадом аст?",
+   "options": [
+    "ҷарима",
+    "маҳрум кардан аз озодӣ",
+    "ҳабси якумрӣ",
+    "ихроҷ аз кор"
+   ],
+   "answer": 0,
+   "explanation": "Ҷарима — ситонидани пул ба фоидаи давлат — ҷазои маъмурии маъмултарин аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Самое распространённое административное взыскание —",
+   "options": [
+    "штраф",
+    "лишение свободы",
+    "пожизненное заключение",
+    "увольнение"
+   ],
+   "answer": 0,
+   "explanation": "Штраф — денежное взыскание в пользу государства — самое частое административное наказание.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #2",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳуқуқвайронкунии маъмурӣ аз ҷиноят бо чӣ фарқ мекунад?",
+   "options": [
+    "ҳеҷ фарқ надорад",
+    "танҳо шахсони ҳуқуқӣ ҷавоб медиҳанд",
+    "хавфи ҷамъиятиаш камтар аст",
+    "ҳамеша бо ҳабс ҷазо дода мешавад"
+   ],
+   "answer": 2,
+   "explanation": "Ҷиноят хавфи ҷамъиятии бештар дорад; ҳуқуқвайронкунии маъмурӣ — сабуктар аст ва ҷазояш нармтар.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Чем административное правонарушение отличается от преступления?",
+   "options": [
+    "ничем",
+    "отвечают только юридические лица",
+    "меньшей общественной опасностью",
+    "всегда наказывается арестом"
+   ],
+   "answer": 2,
+   "explanation": "Преступление более общественно опасно; административный проступок легче, и наказание мягче.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #3",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадоме аз инҳо ҳуқуқвайронкунии маъмурӣ аст?",
+   "options": [
+    "куштор",
+    "дуздии калон",
+    "дер омадан ба кор",
+    "гузаштан аз кӯча ҳангоми чароғи сурх"
+   ],
+   "answer": 3,
+   "explanation": "Вайрон кардани қоидаҳои ҳаракат дар роҳ — ҳуқуқвайронкунии маъмурӣ; дер омадан ба кор — хатои интизомӣ, куштор — ҷиноят.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Что из перечисленного — административное правонарушение?",
+   "options": [
+    "убийство",
+    "крупная кража",
+    "опоздание на работу",
+    "переход улицы на красный свет"
+   ],
+   "answer": 3,
+   "explanation": "Нарушение правил дорожного движения — административное правонарушение; опоздание — дисциплинарный проступок, убийство — преступление.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #4",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Дер омадан ба кор кадом навъи хато аст?",
+   "options": [
+    "ҷиноят",
+    "ҳуқуқвайронкунии маъмурӣ",
+    "хатои интизомӣ",
+    "ҳуқуқвайронкунии гражданӣ"
+   ],
+   "answer": 2,
+   "explanation": "Вайрон кардани тартиботи меҳнатӣ хатои интизомӣ аст; барои он корфармо танбеҳ медиҳад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Опоздание на работу — это",
+   "options": [
+    "преступление",
+    "административное правонарушение",
+    "дисциплинарный проступок",
+    "гражданское правонарушение"
+   ],
+   "answer": 2,
+   "explanation": "Нарушение трудового распорядка — дисциплинарный проступок; за него наказывает работодатель.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #5",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Ҳуқуқи маъмурӣ кадом муносибатҳоро танзим мекунад?",
+   "options": [
+    "муносибатҳо дар соҳаи идоракунии давлатӣ",
+    "муносибатҳои оилавӣ",
+    "муносибатҳои меҳнатӣ",
+    "муносибатҳои байналмилалӣ"
+   ],
+   "answer": 0,
+   "explanation": "Ҳуқуқи маъмурӣ кори мақомоти иҷроия ва муносибати онҳоро бо шаҳрвандон танзим мекунад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Административное право регулирует отношения в сфере",
+   "options": [
+    "государственного управления",
+    "семьи",
+    "труда",
+    "международных отношений"
+   ],
+   "answer": 0,
+   "explanation": "Административное право регулирует работу органов исполнительной власти и их отношения с гражданами.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #6",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Огоҳонӣ (огоҳинома) дар ҳуқуқи маъмурӣ чист?",
+   "options": [
+    "навъи ҷазои ҷиноятӣ",
+    "навъи ҷазои маъмурӣ — маҳкумияти расмӣ бе ҷарима",
+    "шартномаи гражданӣ",
+    "ҳукми суд дар парвандаи ҷиноятӣ"
+   ],
+   "answer": 1,
+   "explanation": "Огоҳонӣ — сабуктарин ҷазои маъмурӣ: рафтор расман маҳкум мешавад, вале ҷарима гирифта намешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Предупреждение в административном праве — это",
+   "options": [
+    "вид уголовного наказания",
+    "вид административного взыскания — официальное порицание без штрафа",
+    "гражданский договор",
+    "приговор по уголовному делу"
+   ],
+   "answer": 1,
+   "explanation": "Предупреждение — самое мягкое административное взыскание: проступок официально осуждается, но без штрафа.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #7",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Аз кадом синну сол шахс ба ҷавобгарии маъмурӣ кашида мешавад?",
+   "options": [
+    "12",
+    "14",
+    "18",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "Тибқи КҲМ, шахсе, ки то лаҳзаи содир кардани ҳуқуқвайронкунӣ ба 16-солагӣ расидааст, ҷавобгар аст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "С какого возраста наступает административная ответственность?",
+   "options": [
+    "12",
+    "14",
+    "18",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "По КоАП ответственности подлежит лицо, достигшее к моменту правонарушения 16 лет.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #8",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Барои бебилет савор шудан дар нақлиёти ҷамъиятӣ кадом ҷавобгарӣ пешбинӣ шудааст?",
+   "options": [
+    "маъмурӣ",
+    "ҷиноятӣ",
+    "интизомӣ",
+    "ҳеҷ гуна"
+   ],
+   "answer": 0,
+   "explanation": "Бебилет савор шудан — ҳуқуқвайронкунии сабук аст, барои он ҷаримаи маъмурӣ дода мешавад.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "За безбилетный проезд в общественном транспорте предусмотрена ответственность",
+   "options": [
+    "административная",
+    "уголовная",
+    "дисциплинарная",
+    "никакая"
+   ],
+   "answer": 0,
+   "explanation": "Безбилетный проезд — лёгкий проступок, за него назначают административный штраф.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #9",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Субъекти асосии ҳуқуқи маъмурӣ аз ҷониби давлат кадом аст?",
+   "options": [
+    "ҳизбҳои сиёсӣ",
+    "ташкилотҳои динӣ",
+    "мақомоти ҳокимияти иҷроия",
+    "оилаҳо"
+   ],
+   "answer": 2,
+   "explanation": "Мақомоти иҷроия (вазоратҳо, хадамотҳо, ҳукуматҳои маҳаллӣ) идоракунии давлатиро амалӣ мекунанд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Главный субъект административного права со стороны государства —",
+   "options": [
+    "политические партии",
+    "религиозные организации",
+    "органы исполнительной власти",
+    "семьи"
+   ],
+   "answer": 2,
+   "explanation": "Государственное управление осуществляют органы исполнительной власти: министерства, службы, местные органы.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #10",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Протоколи ҳуқуқвайронкунии маъмуриро кӣ тартиб медиҳад?",
+   "options": [
+    "ҷабрдида",
+    "шахси мансабдори ваколатдор (масалан, нозири ВКД)",
+    "ҳамсоя",
+    "адвокат"
+   ],
+   "answer": 1,
+   "explanation": "Протоколро шахси мансабдоре тартиб медиҳад, ки қонун ба ӯ чунин ваколат додааст.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Протокол об административном правонарушении составляет",
+   "options": [
+    "потерпевший",
+    "уполномоченное должностное лицо (например, инспектор ГАИ)",
+    "сосед",
+    "адвокат"
+   ],
+   "answer": 1,
+   "explanation": "Протокол составляет должностное лицо, которому закон дал такие полномочия.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #11",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "tg",
+   "stem": "Кадоме аз инҳо ҷазои маъмурӣ НЕСТ?",
+   "options": [
+    "ҷарима",
+    "огоҳонӣ",
+    "маҳрум кардан аз ҳуқуқи рондани нақлиёт",
+    "маҳрум кардан аз озодӣ ба мӯҳлати 5 сол"
+   ],
+   "answer": 3,
+   "explanation": "Маҳрум кардан аз озодӣ ба солҳо — ҷазои ҷиноятӣ аст; дигар ҷавобҳо ҷазоҳои маъмурианд.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · tg #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  },
+  {
+   "topic": "law.admin",
+   "type": "SINGLE",
+   "lang": "ru",
+   "stem": "Что НЕ является административным взысканием?",
+   "options": [
+    "штраф",
+    "предупреждение",
+    "лишение права управления транспортом",
+    "лишение свободы на 5 лет"
+   ],
+   "answer": 3,
+   "explanation": "Лишение свободы на годы — уголовное наказание; остальное — административные взыскания.",
+   "explanationStatus": "APPROVED",
+   "difficulty": 2,
+   "source": "GENERATED",
+   "sourceRef": "claude-session 2026-11 · law.admin · ru #12",
+   "status": "APPROVED",
+   "reviewNote": "Проверено Claude 30.11.2026 (без учителя)"
+  }
+ ]
+}
